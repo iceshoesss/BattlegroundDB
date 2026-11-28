@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "37.0.3",
-    "fetchedAt": "2026-11-18T01:29:54.684Z",
-    "totalCards": 1466
+    "fetchedAt": "2026-11-28T01:46:25.811Z",
+    "totalCards": 1462
   },
   "cards": [
     {
@@ -21891,35 +21891,6 @@
       "isBuddy": false
     },
     {
-      "id": 120900,
-      "cardId": "BG32_815",
-      "name": "Shifting Tide",
-      "nameZh": "变换之潮",
-      "textZh": "使一个随从获得+1/+1，触发两次。如果该随从是纳迦，重复此效果。",
-      "tier": 4,
-      "cardType": "spell",
-      "minionTypes": [],
-      "attack": 0,
-      "health": 0,
-      "attackGold": 0,
-      "healthGold": 0,
-      "manaCost": 1,
-      "keywords": [],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        126629,
-        119938
-      ],
-      "isToken": false,
-      "isBuddy": false
-    },
-    {
       "id": 132140,
       "cardId": "BG36_301t",
       "name": "Sludge Corrosion",
@@ -21945,35 +21916,6 @@
         133096,
         133102,
         134443
-      ],
-      "isToken": false,
-      "isBuddy": false
-    },
-    {
-      "id": 110406,
-      "cardId": "BG28_606",
-      "name": "Spitescale Special",
-      "nameZh": "恶鳞套餐",
-      "textZh": "随机获取3张<b>塑造法术</b>的\n法术牌。",
-      "tier": 4,
-      "cardType": "spell",
-      "minionTypes": [],
-      "attack": 0,
-      "health": 0,
-      "attackGold": 0,
-      "healthGold": 0,
-      "manaCost": 2,
-      "keywords": [],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        127562,
-        111400
       ],
       "isToken": false,
       "isBuddy": false
@@ -22515,34 +22457,6 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [],
-      "isToken": false,
-      "isBuddy": false
-    },
-    {
-      "id": 130713,
-      "cardId": "BG35_922",
-      "name": "Queen's Command",
-      "nameZh": "女王的命令",
-      "textZh": "使你的随从获得+2/+2。使你的所有纳迦额外获得+2/+2。",
-      "tier": 5,
-      "cardType": "spell",
-      "minionTypes": [],
-      "attack": 0,
-      "health": 0,
-      "attackGold": 0,
-      "healthGold": 0,
-      "manaCost": 2,
-      "keywords": [],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        126918
-      ],
       "isToken": false,
       "isBuddy": false
     },
@@ -38504,29 +38418,6 @@
       "pool": true,
       "childIds": [],
       "trinketTier": "greater",
-      "isToken": false,
-      "isBuddy": false
-    },
-    {
-      "id": 111962,
-      "cardId": "BG30_MagicItem_973",
-      "name": "Minion Bait",
-      "nameZh": "随从诱饵",
-      "textZh": "每当酒馆<b>刷新</b>时，总会额外提供2个\n92。",
-      "cardType": "trinket",
-      "minionTypes": [],
-      "attack": 0,
-      "health": 0,
-      "attackGold": 0,
-      "healthGold": 0,
-      "manaCost": 0,
-      "keywords": [],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [],
-      "trinketTier": "lesser",
       "isToken": false,
       "isBuddy": false
     },
