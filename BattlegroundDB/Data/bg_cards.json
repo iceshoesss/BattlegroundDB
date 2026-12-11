@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "37.2.1",
-    "fetchedAt": "2026-12-08T06:21:26.201Z",
-    "totalCards": 1484
+    "version": "37.2.2",
+    "fetchedAt": "2026-12-11T09:34:11.398Z",
+    "totalCards": 1487
   },
   "cards": [
     {
@@ -204,39 +204,32 @@
         120259,
         120260,
         120261,
+        120285,
         120262,
+        120286,
         120263,
         120265,
-        120272,
-        120275,
-        120277,
-        120285,
-        120286,
         120287,
         120288,
         120289,
+        120272,
+        120275,
         120290,
+        120277,
         120291,
         120292,
-        120293,
-        120294,
-        120295,
-        120296,
-        120309,
-        120297,
-        120310,
-        120298,
-        120311,
-        120312,
         120316,
-        120313,
+        120293,
         120317,
-        120314,
+        120294,
         120318,
-        120315,
+        120295,
         120319,
+        120296,
         120320,
+        120297,
         120321,
+        120298,
         120322,
         120323,
         120324,
@@ -245,8 +238,15 @@
         120327,
         120331,
         120332,
+        120309,
         120333,
+        120310,
         120334,
+        120311,
+        120312,
+        120313,
+        120314,
+        120315,
         120799
       ],
       "dbfIdGold": 118685,
@@ -852,9 +852,9 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        136344,
         135985,
-        136272
+        136272,
+        136344
       ],
       "isToken": false,
       "isBuddy": false
@@ -1672,10 +1672,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 70150,
       "isToken": false,
@@ -2091,10 +2091,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 122569,
       "isToken": false,
@@ -2356,7 +2356,7 @@
       "cardId": "BG37_314",
       "name": "Ambitious Cannoneer",
       "nameZh": "豪壮的火炮手",
-      "textZh": "<b>使命：</b>在你的回合结束时本随从具有7点或以上攻击力，即可使你的铸币上限提高1枚。",
+      "textZh": "<b>使命：</b>在你的回合结束时本随从具有6点或以上攻击力，即可使你的铸币上限提高1枚。",
       "tier": 2,
       "cardType": "minion",
       "minionType": "Pirate",
@@ -2386,7 +2386,7 @@
       "cardId": "BG_TTN_401",
       "name": "Ancestral Automaton",
       "nameZh": "星元自动机",
-      "textZh": "在本局对战中，你每召唤过一个其他星元自动机，便拥有+3/+2<i>（无论本随从在哪）</i>。",
+      "textZh": "在本局对战中，你每召唤过一个其他星元自动机，便拥有+4/+2<i>（无论本随从在哪）</i>。",
       "tier": 2,
       "cardType": "minion",
       "minionType": "Mech",
@@ -2651,10 +2651,10 @@
       "minionTypes": [
         "Quilboar"
       ],
-      "attack": 3,
-      "health": 2,
-      "attackGold": 6,
-      "healthGold": 4,
+      "attack": 4,
+      "health": 3,
+      "attackGold": 8,
+      "healthGold": 6,
       "manaCost": 0,
       "keywords": [
         "Taunt",
@@ -2668,10 +2668,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 130146,
       "isToken": false,
@@ -3084,10 +3084,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 104958,
       "isToken": false,
@@ -3105,9 +3105,9 @@
       "minionTypes": [
         "Demon"
       ],
-      "attack": 1,
+      "attack": 2,
       "health": 4,
-      "attackGold": 2,
+      "attackGold": 4,
       "healthGold": 8,
       "manaCost": 0,
       "keywords": [],
@@ -3160,7 +3160,7 @@
       "cardId": "BG26_805",
       "name": "Humming Bird",
       "nameZh": "哼鸣蜂鸟",
-      "textZh": "<b>战斗开始时：</b>在本场战斗的剩余时间内，你的野兽拥有+1攻击力。",
+      "textZh": "<b>战斗开始时：</b>在本场战斗的剩余时间内，你的随从拥有+1攻击力。",
       "tier": 2,
       "cardType": "minion",
       "minionType": "Beast",
@@ -3168,9 +3168,9 @@
         "Beast"
       ],
       "attack": 1,
-      "health": 4,
+      "health": 3,
       "attackGold": 2,
-      "healthGold": 8,
+      "healthGold": 6,
       "manaCost": 0,
       "keywords": [
         "Start of Combat"
@@ -3430,10 +3430,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 98934,
       "isToken": false,
@@ -3507,10 +3507,10 @@
       "tier": 2,
       "cardType": "minion",
       "minionTypes": [],
-      "attack": 4,
-      "health": 4,
-      "attackGold": 8,
-      "healthGold": 8,
+      "attack": 3,
+      "health": 3,
+      "attackGold": 6,
+      "healthGold": 6,
       "manaCost": 0,
       "keywords": [
         "Discover"
@@ -3605,9 +3605,9 @@
         "Quilboar"
       ],
       "attack": 2,
-      "health": 4,
+      "health": 5,
       "attackGold": 4,
-      "healthGold": 8,
+      "healthGold": 10,
       "manaCost": 0,
       "keywords": [
         "Rally"
@@ -3620,10 +3620,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 70161,
       "isToken": false,
@@ -4127,9 +4127,9 @@
         "Aberration"
       ],
       "attack": 2,
-      "health": 2,
+      "health": 1,
       "attackGold": 4,
-      "healthGold": 4,
+      "healthGold": 2,
       "manaCost": 0,
       "keywords": [
         "Deathrattle"
@@ -4472,6 +4472,42 @@
       "isBuddy": false
     },
     {
+      "id": 120025,
+      "cardId": "BG32_172",
+      "name": "Auto Assembler",
+      "nameZh": "自动装配机",
+      "textZh": "<b>磁力</b>。<b>亡语：</b>召唤一个星元自动机。",
+      "tier": 3,
+      "cardType": "minion",
+      "minionType": "Mech",
+      "minionTypes": [
+        "Mech"
+      ],
+      "attack": 2,
+      "health": 2,
+      "attackGold": 4,
+      "healthGold": 4,
+      "manaCost": 0,
+      "keywords": [
+        "Deathrattle",
+        "Magnetic"
+      ],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [
+        108432,
+        133069
+      ],
+      "dbfIdGold": 120026,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
       "id": 77851,
       "cardId": "BG20_HERO_101_Buddy",
       "name": "Baby Elekk",
@@ -4697,7 +4733,7 @@
       "cardId": "BG37_042",
       "name": "Crypt Crawler",
       "nameZh": "地穴爬行者",
-      "textZh": "<b>使命：</b>一旦18个友方随从死亡，在本局对战中你的亡灵拥有+10攻击力，无论它们在哪。<i>（还剩18个！）</i>",
+      "textZh": "<b>使命：</b>一旦15个友方随从死亡，在本局对战中你的亡灵拥有+10攻击力，无论它们在哪。<i>（还剩15个！）</i>",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Undead",
@@ -4779,10 +4815,10 @@
       "pool": true,
       "childIds": [
         71459,
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 77536,
       "isToken": false,
@@ -4916,7 +4952,7 @@
       "cardId": "BG37_887",
       "name": "Driftaway Djinni",
       "nameZh": "飘荡灯神",
-      "textZh": "每当一个友方元素获得一个<b>额外关键词</b>，获得+3/+4。",
+      "textZh": "每当一个友方随从获得一个<b>额外关键词</b>，获得+3/+4。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Elemental",
@@ -5068,10 +5104,10 @@
       "childIds": [
         113907,
         113908,
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 113155,
       "isToken": false,
@@ -5108,6 +5144,42 @@
         105752
       ],
       "dbfIdGold": 136126,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
+      "id": 120689,
+      "cardId": "BG32_336",
+      "name": "Gormling Gourmet",
+      "nameZh": "戈姆蛴食客",
+      "textZh": "<b>嘲讽</b>。<b>战吼，亡语：</b>获取一张海鲜乱炖。",
+      "tier": 3,
+      "cardType": "minion",
+      "minionType": "Murloc",
+      "minionTypes": [
+        "Murloc"
+      ],
+      "attack": 3,
+      "health": 3,
+      "attackGold": 6,
+      "healthGold": 6,
+      "manaCost": 0,
+      "keywords": [
+        "Taunt",
+        "Deathrattle",
+        "Battlecry"
+      ],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [
+        120940
+      ],
+      "dbfIdGold": 120690,
       "isToken": false,
       "isBuddy": false
     },
@@ -5174,38 +5246,6 @@
         136104
       ],
       "dbfIdGold": 136109,
-      "isToken": false,
-      "isBuddy": false
-    },
-    {
-      "id": 135473,
-      "cardId": "BG37_863",
-      "name": "Greymist Infiltrator",
-      "nameZh": "灰雾渗透者",
-      "textZh": "<b>使命：</b>一旦本随从受到20点伤害，获取一张布莱恩的好戏。<i>（还剩20点！）</i>",
-      "tier": 3,
-      "cardType": "minion",
-      "minionType": "Murloc",
-      "minionTypes": [
-        "Murloc"
-      ],
-      "attack": 4,
-      "health": 6,
-      "attackGold": 8,
-      "healthGold": 12,
-      "manaCost": 0,
-      "keywords": [],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        66458
-      ],
-      "dbfIdGold": 135474,
       "isToken": false,
       "isBuddy": false
     },
@@ -5287,10 +5327,10 @@
       "minionTypes": [
         "Demon"
       ],
-      "attack": 4,
-      "health": 6,
-      "attackGold": 8,
-      "healthGold": 12,
+      "attack": 3,
+      "health": 5,
+      "attackGold": 6,
+      "healthGold": 10,
       "manaCost": 0,
       "keywords": [
         "Taunt"
@@ -5359,8 +5399,8 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        121719,
-        121721
+        121721,
+        121719
       ],
       "dbfIdGold": 120224,
       "isToken": false,
@@ -5655,10 +5695,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 104765,
       "isToken": false,
@@ -5761,40 +5801,6 @@
       "dbfIdGold": 113636,
       "isToken": false,
       "isBuddy": true
-    },
-    {
-      "id": 62230,
-      "cardId": "BGS_078",
-      "name": "Monstrous Macaw",
-      "nameZh": "巨大的金刚鹦鹉",
-      "textZh": "<b>进击：</b>触发你最左边的<b>亡语</b><i>（本随从的除外）</i>。",
-      "tier": 3,
-      "cardType": "minion",
-      "minionType": "Beast",
-      "minionTypes": [
-        "Beast"
-      ],
-      "attack": 4,
-      "health": 3,
-      "attackGold": 8,
-      "healthGold": 6,
-      "manaCost": 0,
-      "keywords": [
-        "Rally"
-      ],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        120152
-      ],
-      "dbfIdGold": 62231,
-      "isToken": false,
-      "isBuddy": false
     },
     {
       "id": 108992,
@@ -5980,10 +5986,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 98947,
       "isToken": false,
@@ -6020,38 +6026,6 @@
       "pool": true,
       "childIds": [],
       "dbfIdGold": 112366,
-      "isToken": false,
-      "isBuddy": false
-    },
-    {
-      "id": 134547,
-      "cardId": "BG37_018",
-      "name": "Prototype Builder",
-      "nameZh": "原型构筑机",
-      "textZh": "每场战斗中，一旦你有空位，召唤一个星元自动机，并使其获得本随从的<b><b>额外关键词</b></b>。",
-      "tier": 3,
-      "cardType": "minion",
-      "minionType": "Mech",
-      "minionTypes": [
-        "Mech"
-      ],
-      "attack": 1,
-      "health": 1,
-      "attackGold": 2,
-      "healthGold": 2,
-      "manaCost": 0,
-      "keywords": [],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        108432
-      ],
-      "dbfIdGold": 134548,
       "isToken": false,
       "isBuddy": false
     },
@@ -6122,7 +6096,7 @@
       "cardId": "BG31_300",
       "name": "Reverber Drake",
       "nameZh": "混响幼龙",
-      "textZh": "<b>战吼：</b>对一条友方的龙施放回响咆哮。",
+      "textZh": "<b>战吼：</b>对一个友方随从施放回响咆哮。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Dragon",
@@ -6216,40 +6190,6 @@
       "dbfIdGold": 114599,
       "isToken": false,
       "isBuddy": true
-    },
-    {
-      "id": 136344,
-      "cardId": "BG37_521",
-      "name": "Sickly Ooze",
-      "nameZh": "粘稠软泥怪",
-      "textZh": "<b>进击：</b>获取一张成长软泥怪。",
-      "tier": 3,
-      "cardType": "minion",
-      "minionType": "Aberration",
-      "minionTypes": [
-        "Aberration"
-      ],
-      "attack": 2,
-      "health": 4,
-      "attackGold": 4,
-      "healthGold": 8,
-      "manaCost": 0,
-      "keywords": [
-        "Rally"
-      ],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        132156
-      ],
-      "dbfIdGold": 136345,
-      "isToken": false,
-      "isBuddy": false
     },
     {
       "id": 77468,
@@ -6424,10 +6364,10 @@
       "minionTypes": [
         "Pirate"
       ],
-      "attack": 2,
-      "health": 4,
-      "attackGold": 4,
-      "healthGold": 8,
+      "attack": 3,
+      "health": 5,
+      "attackGold": 6,
+      "healthGold": 10,
       "manaCost": 0,
       "keywords": [
         "End of Turn"
@@ -6449,17 +6389,17 @@
       "cardId": "BG37_037",
       "name": "Tenacious Thorn-witch",
       "nameZh": "顽强的棘刺女巫",
-      "textZh": "<b>使命：</b>一旦对本随从施放8个法术，你的<b>鲜血宝石</b>在本局对战中使随从额外获得+2/+3。<i>（还剩8个！）</i>",
+      "textZh": "<b>使命：</b>一旦对本随从施放8个法术，你的<b>鲜血宝石</b>在本局对战中使随从额外获得+2/+2。<i>（还剩8个！）</i>",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Quilboar",
       "minionTypes": [
         "Quilboar"
       ],
-      "attack": 3,
-      "health": 3,
-      "attackGold": 6,
-      "healthGold": 6,
+      "attack": 5,
+      "health": 6,
+      "attackGold": 10,
+      "healthGold": 12,
       "manaCost": 0,
       "keywords": [],
       "categories": [
@@ -6470,10 +6410,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 134586,
       "isToken": false,
@@ -6683,7 +6623,7 @@
       "cardId": "BG37_Giant_836",
       "name": "Timewarped Avalanche Caller",
       "nameZh": "时空扭曲雪崩召唤者",
-      "textZh": "<b>发动（0）：</b>出售一个友方元素以获得其<b>额外关键词</b>和属性值。",
+      "textZh": "<b>发动（0）：</b>出售一个友方随从以获得其<b>额外关键词</b>和属性值。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Elemental",
@@ -6905,7 +6845,7 @@
       "cardId": "BG37_Giant_891",
       "name": "Timewarped Clan Trainer",
       "nameZh": "时空扭曲氏族训练官",
-      "textZh": "<b>发动（2）：</b>使你攻击力最低的两个随从的属性值翻倍。",
+      "textZh": "<b>发动（3）：</b>使你攻击力最低的两个随从的属性值翻倍。",
       "tier": 3,
       "cardType": "minion",
       "minionTypes": [],
@@ -6941,10 +6881,10 @@
       "minionTypes": [
         "Murloc"
       ],
-      "attack": 3,
-      "health": 5,
-      "attackGold": 6,
-      "healthGold": 10,
+      "attack": 4,
+      "health": 8,
+      "attackGold": 8,
+      "healthGold": 16,
       "manaCost": 2,
       "keywords": [
         "Rally"
@@ -7125,17 +7065,17 @@
       "cardId": "BG37_Giant_523",
       "name": "Timewarped Duke",
       "nameZh": "时空扭曲公爵",
-      "textZh": "在本局对战中，你每弃掉一张牌，便拥有+4/+4<i>（无论本随从在哪）</i>。",
+      "textZh": "在本局对战中，你每弃掉一张牌，便拥有+3/+3<i>（无论本随从在哪）</i>。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Aberration",
       "minionTypes": [
         "Aberration"
       ],
-      "attack": 4,
-      "health": 4,
-      "attackGold": 8,
-      "healthGold": 8,
+      "attack": 3,
+      "health": 3,
+      "attackGold": 6,
+      "healthGold": 6,
       "manaCost": 1,
       "keywords": [
         "Aura"
@@ -7261,7 +7201,7 @@
       "health": 9,
       "attackGold": 4,
       "healthGold": 18,
-      "manaCost": 2,
+      "manaCost": 1,
       "keywords": [
         "Avenge"
       ],
@@ -7273,10 +7213,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 127432,
       "isToken": false,
@@ -7409,7 +7349,7 @@
       "cardId": "BG34_Giant_581",
       "name": "Timewarped Hyena",
       "nameZh": "时空扭曲土狼",
-      "textZh": "每当一只友方野兽死亡，永久获得+2/+3。",
+      "textZh": "每当一只友方野兽死亡，永久获得+3/+4。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Beast",
@@ -7417,9 +7357,9 @@
         "Beast"
       ],
       "attack": 3,
-      "health": 5,
+      "health": 4,
       "attackGold": 6,
-      "healthGold": 10,
+      "healthGold": 8,
       "manaCost": 1,
       "keywords": [],
       "categories": [
@@ -7439,16 +7379,16 @@
       "cardId": "BG34_Giant_306",
       "name": "Timewarped Jazzer",
       "nameZh": "时空扭曲爵士乐手",
-      "textZh": "<b>亡语：</b>在本局对战中，你的<b>鲜血宝石</b>会额外获得+2生命值。",
+      "textZh": "<b>亡语：</b>在本局对战中，你的<b>鲜血宝石</b>会额外获得+3生命值。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Quilboar",
       "minionTypes": [
         "Quilboar"
       ],
-      "attack": 5,
+      "attack": 6,
       "health": 3,
-      "attackGold": 10,
+      "attackGold": 12,
       "healthGold": 6,
       "manaCost": 2,
       "keywords": [
@@ -7462,10 +7402,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 127433,
       "isToken": false,
@@ -7513,10 +7453,10 @@
       "tier": 3,
       "cardType": "minion",
       "minionTypes": [],
-      "attack": 3,
-      "health": 5,
-      "attackGold": 6,
-      "healthGold": 10,
+      "attack": 5,
+      "health": 7,
+      "attackGold": 10,
+      "healthGold": 14,
       "manaCost": 2,
       "keywords": [
         "Start of Turn"
@@ -7571,7 +7511,7 @@
       "cardId": "BG37_Giant_899",
       "name": "Timewarped Morchie",
       "nameZh": "时空扭曲米罗克",
-      "textZh": "<b><b>发动（4）：</b>发现</b>一张来自小型<b>时空扭曲</b>的消耗为（2）的随从牌。",
+      "textZh": "<b><b>发动（2）：</b>发现</b>一张来自小型<b>时空扭曲</b>的消耗为（2）的随从牌。",
       "tier": 3,
       "cardType": "minion",
       "minionTypes": [],
@@ -7632,16 +7572,16 @@
       "cardId": "BG34_Giant_207",
       "name": "Timewarped Murcules",
       "nameZh": "时空扭曲摩拉克力斯",
-      "textZh": "<b>圣盾</b>。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+4/+4。",
+      "textZh": "<b>圣盾</b>。每当本随从消灭一个随从时，使你手牌中最左边的随从牌获得+6/+6。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Murloc",
       "minionTypes": [
         "Murloc"
       ],
-      "attack": 10,
+      "attack": 9,
       "health": 5,
-      "attackGold": 20,
+      "attackGold": 18,
       "healthGold": 10,
       "manaCost": 1,
       "keywords": [
@@ -7671,10 +7611,10 @@
       "minionTypes": [
         "Mech"
       ],
-      "attack": 4,
-      "health": 4,
-      "attackGold": 8,
-      "healthGold": 8,
+      "attack": 6,
+      "health": 6,
+      "attackGold": 12,
+      "healthGold": 12,
       "manaCost": 1,
       "keywords": [],
       "categories": [
@@ -7694,7 +7634,7 @@
       "cardId": "BG37_Giant_805",
       "name": "Timewarped Mycologist",
       "nameZh": "时空扭曲真菌学家",
-      "textZh": "<b>发动（1）：</b><b>发现</b>一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
+      "textZh": "<b>发动（2）：</b><b>发现</b>一张酒馆法术牌，获取一张1/1的鱼人并教会它该法术。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Murloc",
@@ -7738,7 +7678,7 @@
       "health": 2,
       "attackGold": 8,
       "healthGold": 4,
-      "manaCost": 1,
+      "manaCost": 2,
       "keywords": [
         "Reborn",
         "Activate"
@@ -7768,10 +7708,10 @@
         "Beast",
         "Pirate"
       ],
-      "attack": 2,
-      "health": 6,
-      "attackGold": 4,
-      "healthGold": 12,
+      "attack": 8,
+      "health": 4,
+      "attackGold": 16,
+      "healthGold": 8,
       "manaCost": 1,
       "keywords": [
         "Start of Turn",
@@ -7869,7 +7809,7 @@
       "health": 3,
       "attackGold": 6,
       "healthGold": 6,
-      "manaCost": 2,
+      "manaCost": 1,
       "keywords": [
         "Activate"
       ],
@@ -7934,9 +7874,9 @@
         "Quilboar"
       ],
       "attack": 2,
-      "health": 8,
+      "health": 10,
       "attackGold": 4,
-      "healthGold": 16,
+      "healthGold": 20,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -7947,10 +7887,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 127352,
       "isToken": false,
@@ -7984,10 +7924,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 135965,
       "isToken": false,
@@ -8030,17 +7970,17 @@
       "cardId": "BG37_Giant_170",
       "name": "Timewarped Recyclebot",
       "nameZh": "时空扭曲清理机器人",
-      "textZh": "当你出售本随从，获取一张具有本随从<b><b>额外关键词</b></b>和属性值的<b>磁力</b>卫星。",
+      "textZh": "当你出售本随从，获取2张具有本随从<b>额外关键词</b>和属性值的<b>磁力</b>卫星。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Mech",
       "minionTypes": [
         "Mech"
       ],
-      "attack": 8,
-      "health": 10,
-      "attackGold": 16,
-      "healthGold": 20,
+      "attack": 6,
+      "health": 8,
+      "attackGold": 12,
+      "healthGold": 16,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -8133,7 +8073,7 @@
       "health": 4,
       "attackGold": 8,
       "healthGold": 8,
-      "manaCost": 2,
+      "manaCost": 1,
       "keywords": [
         "Activate"
       ],
@@ -8156,17 +8096,17 @@
       "cardId": "BG34_Giant_300",
       "name": "Timewarped Rewinder",
       "nameZh": "时空扭曲回溯者",
-      "textZh": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+2生命值。",
+      "textZh": "在你的英雄受到伤害后，回溯该伤害并使你的恶魔获得+1生命值。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Demon",
       "minionTypes": [
         "Demon"
       ],
-      "attack": 5,
-      "health": 6,
-      "attackGold": 10,
-      "healthGold": 12,
+      "attack": 6,
+      "health": 7,
+      "attackGold": 12,
+      "healthGold": 14,
       "manaCost": 1,
       "keywords": [],
       "categories": [
@@ -8193,10 +8133,10 @@
       "minionTypes": [
         "Aberration"
       ],
-      "attack": 5,
-      "health": 6,
-      "attackGold": 10,
-      "healthGold": 12,
+      "attack": 3,
+      "health": 4,
+      "attackGold": 6,
+      "healthGold": 8,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -8283,17 +8223,17 @@
       "cardId": "BG34_Giant_202",
       "name": "Timewarped Saurolisk",
       "nameZh": "时空扭曲巨蜥",
-      "textZh": "在你触发一个<b>亡语</b>后，永久获得+4/+3。",
+      "textZh": "在你触发一个<b>亡语</b>后，永久获得+5/+4。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Beast",
       "minionTypes": [
         "Beast"
       ],
-      "attack": 4,
-      "health": 3,
-      "attackGold": 8,
-      "healthGold": 6,
+      "attack": 5,
+      "health": 4,
+      "attackGold": 10,
+      "healthGold": 8,
       "manaCost": 1,
       "keywords": [],
       "categories": [
@@ -8313,17 +8253,17 @@
       "cardId": "BG34_Giant_017",
       "name": "Timewarped Scourfin",
       "nameZh": "时空扭曲寻宝鱼人",
-      "textZh": "<b><b>嘲讽</b>。</b><b>亡语：</b>随机使你手牌中的一张随从牌获得+7/+7并召唤它，其登场仅限本场\n战斗。",
+      "textZh": "<b><b>嘲讽</b>。</b><b>亡语：</b>随机使你手牌中的一张随从牌获得+10/+10并召唤它，其登场仅限本场\n战斗。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Murloc",
       "minionTypes": [
         "Murloc"
       ],
-      "attack": 7,
-      "health": 7,
-      "attackGold": 14,
-      "healthGold": 14,
+      "attack": 5,
+      "health": 5,
+      "attackGold": 10,
+      "healthGold": 10,
       "manaCost": 1,
       "keywords": [
         "Taunt",
@@ -8357,7 +8297,7 @@
       "health": 3,
       "attackGold": 14,
       "healthGold": 6,
-      "manaCost": 1,
+      "manaCost": 2,
       "keywords": [
         "Deathrattle",
         "Battlecry"
@@ -8370,10 +8310,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 135967,
       "isToken": false,
@@ -8549,18 +8489,18 @@
       "cardId": "BG37_Giant_521",
       "name": "Timewarped Soldier",
       "nameZh": "时空扭曲士兵",
-      "textZh": "每当本随从获得属性值，使你的<b>神明</b>获得等量属性值。",
+      "textZh": "在战斗之外，每当本随从获得属性值，使你的<b>神明</b>获得等量属性值。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Aberration",
       "minionTypes": [
         "Aberration"
       ],
-      "attack": 4,
-      "health": 6,
-      "attackGold": 8,
-      "healthGold": 12,
-      "manaCost": 1,
+      "attack": 5,
+      "health": 7,
+      "attackGold": 10,
+      "healthGold": 14,
+      "manaCost": 2,
       "keywords": [],
       "categories": [
         "timewarped"
@@ -8637,13 +8577,13 @@
       "cardId": "BG34_Giant_605",
       "name": "Timewarped Traveler",
       "nameZh": "时空扭曲旅行者",
-      "textZh": "<b>复仇（4）：</b>随机获取一张来自小型<b>时空扭曲</b>的消耗为1的牌。",
+      "textZh": "<b>复仇（3）：</b>随机获取一张来自小型<b>时空扭曲</b>的消耗为1的牌。",
       "tier": 3,
       "cardType": "minion",
       "minionTypes": [],
-      "attack": 4,
+      "attack": 3,
       "health": 8,
-      "attackGold": 8,
+      "attackGold": 6,
       "healthGold": 16,
       "manaCost": 1,
       "keywords": [
@@ -8677,7 +8617,7 @@
       "health": 8,
       "attackGold": 12,
       "healthGold": 16,
-      "manaCost": 1,
+      "manaCost": 2,
       "keywords": [
         "End of Turn"
       ],
@@ -8715,7 +8655,7 @@
       "health": 8,
       "attackGold": 4,
       "healthGold": 16,
-      "manaCost": 2,
+      "manaCost": 1,
       "keywords": [],
       "categories": [
         "timewarped"
@@ -8777,7 +8717,7 @@
       "health": 8,
       "attackGold": 6,
       "healthGold": 16,
-      "manaCost": 2,
+      "manaCost": 1,
       "keywords": [],
       "categories": [
         "timewarped"
@@ -8955,7 +8895,7 @@
       "cardId": "BG36_763",
       "name": "Treasure Parrot",
       "nameZh": "财宝鹦鹉",
-      "textZh": "<b>使命：</b>一旦本随从造成35点伤害，获取一张点金之触。<i>（还剩35点！）</i>",
+      "textZh": "<b>使命：</b>一旦本随从造成30点伤害，获取一张点金之触。<i>（还剩30点！）</i>",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Beast",
@@ -9107,7 +9047,7 @@
       "cardId": "BGDUO_700",
       "name": "Voidpriest Cloner",
       "nameZh": "虚空祭神复制师",
-      "textZh": "在你弃掉一张牌后，<b>传递</b>一张该牌的原始版复制。<i>（每回合一次。）</i>",
+      "textZh": "在你弃掉一张非<b><b>时空扭曲</b></b>牌后，<b>传递</b>一张该牌的原始版复制。<i>（每回合一次。）</i>",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Aberration",
@@ -9170,16 +9110,16 @@
       "cardId": "BG34_856",
       "name": "Waveling",
       "nameZh": "幼体水波",
-      "textZh": "<b>亡语：</b>在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+4/+4。",
+      "textZh": "<b>亡语：</b>在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+6/+6。",
       "tier": 3,
       "cardType": "minion",
       "minionType": "Elemental",
       "minionTypes": [
         "Elemental"
       ],
-      "attack": 5,
+      "attack": 3,
       "health": 1,
-      "attackGold": 10,
+      "attackGold": 6,
       "healthGold": 2,
       "manaCost": 0,
       "keywords": [
@@ -9256,6 +9196,36 @@
       "pool": true,
       "childIds": [],
       "dbfIdGold": 64190,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
+      "id": 133455,
+      "cardId": "BG36_181",
+      "name": "Air Baller",
+      "nameZh": "空气投球手",
+      "textZh": "当你出售本随从时，使你的随从获得+2/+2。提升你此后投球手的效果。",
+      "tier": 4,
+      "cardType": "minion",
+      "minionType": "Elemental",
+      "minionTypes": [
+        "Elemental"
+      ],
+      "attack": 6,
+      "health": 6,
+      "attackGold": 12,
+      "healthGold": 12,
+      "manaCost": 0,
+      "keywords": [],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [],
+      "dbfIdGold": 133456,
       "isToken": false,
       "isBuddy": false
     },
@@ -9357,16 +9327,16 @@
       "cardId": "BG32_873",
       "name": "Ashen Corruptor",
       "nameZh": "灰烬腐蚀者",
-      "textZh": "在你的英雄受到伤害后，回溯该伤害并使酒馆中的随从在本回合中获得+1/+2。",
+      "textZh": "在你的英雄受到伤害后，回溯该伤害并使酒馆中的随从在本回合中获得+1/+1。",
       "tier": 4,
       "cardType": "minion",
       "minionType": "Demon",
       "minionTypes": [
         "Demon"
       ],
-      "attack": 4,
+      "attack": 8,
       "health": 8,
-      "attackGold": 8,
+      "attackGold": 16,
       "healthGold": 16,
       "manaCost": 0,
       "keywords": [],
@@ -9379,42 +9349,6 @@
       "pool": true,
       "childIds": [],
       "dbfIdGold": 121688,
-      "isToken": false,
-      "isBuddy": false
-    },
-    {
-      "id": 120025,
-      "cardId": "BG32_172",
-      "name": "Auto Assembler",
-      "nameZh": "自动装配机",
-      "textZh": "<b>磁力</b>。<b>亡语：</b>召唤一个星元自动机。",
-      "tier": 4,
-      "cardType": "minion",
-      "minionType": "Mech",
-      "minionTypes": [
-        "Mech"
-      ],
-      "attack": 2,
-      "health": 2,
-      "attackGold": 4,
-      "healthGold": 4,
-      "manaCost": 0,
-      "keywords": [
-        "Deathrattle",
-        "Magnetic"
-      ],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        108432,
-        133069
-      ],
-      "dbfIdGold": 120026,
       "isToken": false,
       "isBuddy": false
     },
@@ -9671,10 +9605,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 70174,
       "isToken": false,
@@ -10023,6 +9957,43 @@
       "pool": true,
       "childIds": [],
       "dbfIdGold": 131711,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
+      "id": 134581,
+      "cardId": "BG37_035",
+      "name": "Dauntless Adventurer",
+      "nameZh": "无畏的冒险者",
+      "textZh": "<b>发动（1）：</b>本随从对另一个随从使用2张<b>鲜血宝石</b>。<i>（你的战队中每有一个不同的<b>额外关键词</b>都会提升！）</i>",
+      "tier": 4,
+      "cardType": "minion",
+      "minionType": "Quilboar",
+      "minionTypes": [
+        "Quilboar"
+      ],
+      "attack": 5,
+      "health": 5,
+      "attackGold": 10,
+      "healthGold": 10,
+      "manaCost": 0,
+      "keywords": [
+        "Activate"
+      ],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [
+        70136,
+        130700,
+        130698,
+        130699
+      ],
+      "dbfIdGold": 134582,
       "isToken": false,
       "isBuddy": false
     },
@@ -10509,10 +10480,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 104767,
       "isToken": false,
@@ -10546,42 +10517,6 @@
       "dbfIdGold": 113638,
       "isToken": false,
       "isBuddy": true
-    },
-    {
-      "id": 120689,
-      "cardId": "BG32_336",
-      "name": "Gormling Gourmet",
-      "nameZh": "戈姆蛴食客",
-      "textZh": "<b>嘲讽</b>。<b>战吼，亡语：</b>获取一张海鲜乱炖。",
-      "tier": 4,
-      "cardType": "minion",
-      "minionType": "Murloc",
-      "minionTypes": [
-        "Murloc"
-      ],
-      "attack": 4,
-      "health": 3,
-      "attackGold": 8,
-      "healthGold": 6,
-      "manaCost": 0,
-      "keywords": [
-        "Taunt",
-        "Deathrattle",
-        "Battlecry"
-      ],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        120940
-      ],
-      "dbfIdGold": 120690,
-      "isToken": false,
-      "isBuddy": false
     },
     {
       "id": 104959,
@@ -10646,6 +10581,38 @@
         136104
       ],
       "dbfIdGold": 136128,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
+      "id": 135473,
+      "cardId": "BG37_863",
+      "name": "Greymist Infiltrator",
+      "nameZh": "灰雾渗透者",
+      "textZh": "<b>使命：</b>一旦本随从造成15点伤害，获取一张布莱恩的好戏。<i>（还剩15点！）</i>",
+      "tier": 4,
+      "cardType": "minion",
+      "minionType": "Murloc",
+      "minionTypes": [
+        "Murloc"
+      ],
+      "attack": 5,
+      "health": 6,
+      "attackGold": 10,
+      "healthGold": 12,
+      "manaCost": 0,
+      "keywords": [],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [
+        66458
+      ],
+      "dbfIdGold": 135474,
       "isToken": false,
       "isBuddy": false
     },
@@ -10997,6 +10964,41 @@
       "isBuddy": true
     },
     {
+      "id": 130294,
+      "cardId": "BG35_881",
+      "name": "Leyline Surfacer",
+      "nameZh": "魔网浮灵",
+      "textZh": "<b>战吼，亡语：</b>获取一张奥术吸收。",
+      "tier": 4,
+      "cardType": "minion",
+      "minionType": "Elemental",
+      "minionTypes": [
+        "Elemental"
+      ],
+      "attack": 4,
+      "health": 6,
+      "attackGold": 8,
+      "healthGold": 12,
+      "manaCost": 0,
+      "keywords": [
+        "Deathrattle",
+        "Battlecry"
+      ],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [
+        130311
+      ],
+      "dbfIdGold": 130295,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
       "id": 99011,
       "cardId": "BG26_814",
       "name": "Lovesick Balladist",
@@ -11316,6 +11318,40 @@
       "isBuddy": true
     },
     {
+      "id": 62230,
+      "cardId": "BGS_078",
+      "name": "Monstrous Macaw",
+      "nameZh": "巨大的金刚鹦鹉",
+      "textZh": "<b>进击：</b>触发你最左边的<b>亡语</b><i>（本随从的除外）</i>。",
+      "tier": 4,
+      "cardType": "minion",
+      "minionType": "Beast",
+      "minionTypes": [
+        "Beast"
+      ],
+      "attack": 4,
+      "health": 3,
+      "attackGold": 8,
+      "healthGold": 6,
+      "manaCost": 0,
+      "keywords": [
+        "Rally"
+      ],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [
+        120152
+      ],
+      "dbfIdGold": 62231,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
       "id": 77827,
       "cardId": "TB_BaconShop_HERO_23_Buddy",
       "name": "Muckslinger",
@@ -11584,17 +11620,17 @@
       "cardId": "BG34_690",
       "name": "Plaguerunner",
       "nameZh": "疫病行尸",
-      "textZh": "<b>亡语：</b>在本局对战中，你的亡灵拥有+2攻击力，无论它们在哪。<i>（如果在战斗之外触发，改为+4！）</i>",
+      "textZh": "<b>亡语：</b>在本局对战中，你的亡灵拥有+3攻击力，无论它们在哪。<i>（如果在战斗之外触发，改为+6！）</i>",
       "tier": 4,
       "cardType": "minion",
       "minionType": "Undead",
       "minionTypes": [
         "Undead"
       ],
-      "attack": 4,
-      "health": 2,
-      "attackGold": 8,
-      "healthGold": 4,
+      "attack": 6,
+      "health": 3,
+      "attackGold": 12,
+      "healthGold": 6,
       "manaCost": 0,
       "keywords": [
         "Deathrattle"
@@ -11648,6 +11684,38 @@
       "isBuddy": true
     },
     {
+      "id": 134547,
+      "cardId": "BG37_018",
+      "name": "Prototype Builder",
+      "nameZh": "原型构筑机",
+      "textZh": "每场战斗中，一旦你有空位，召唤一个星元自动机，并使其获得本随从的<b><b>额外关键词</b></b>。",
+      "tier": 4,
+      "cardType": "minion",
+      "minionType": "Mech",
+      "minionTypes": [
+        "Mech"
+      ],
+      "attack": 2,
+      "health": 6,
+      "attackGold": 4,
+      "healthGold": 12,
+      "manaCost": 0,
+      "keywords": [],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [
+        108432
+      ],
+      "dbfIdGold": 134548,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
       "id": 130153,
       "cardId": "BG35_433",
       "name": "Redtusk Thornraiser",
@@ -11675,10 +11743,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 130154,
       "isToken": false,
@@ -11820,7 +11888,7 @@
       "cardId": "BG37_039",
       "name": "Saronite Colossus",
       "nameZh": "萨隆邪铁巨怪",
-      "textZh": "每当你即将召唤放不下的随从，使你生命值最高的随从获得+10/+10。",
+      "textZh": "每当你即将召唤放不下的随从，使你生命值最高的随从获得+12/+12。",
       "tier": 4,
       "cardType": "minion",
       "minionType": "Undead",
@@ -11982,11 +12050,45 @@
       "isBuddy": false
     },
     {
+      "id": 136344,
+      "cardId": "BG37_521",
+      "name": "Sickly Ooze",
+      "nameZh": "粘稠软泥怪",
+      "textZh": "<b>进击：</b>获取一张成长软泥怪。",
+      "tier": 4,
+      "cardType": "minion",
+      "minionType": "Aberration",
+      "minionTypes": [
+        "Aberration"
+      ],
+      "attack": 4,
+      "health": 6,
+      "attackGold": 8,
+      "healthGold": 12,
+      "manaCost": 0,
+      "keywords": [
+        "Rally"
+      ],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [
+        132156
+      ],
+      "dbfIdGold": 136345,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
       "id": 95286,
       "cardId": "BG25_016",
       "name": "Sin'dorei Straight Shot",
       "nameZh": "辛多雷直射手",
-      "textZh": "<b><b>圣盾</b>。<b>风怒</b>。进击：</b>移除目标的所有<b><b>额外关键词</b></b>。",
+      "textZh": "<b><b>圣盾</b>。风怒</b>。<b>进击：</b>移除目标的<b>嘲讽</b>、\n<b>复生</b>和<b>坚韧</b>。",
       "tier": 4,
       "cardType": "minion",
       "minionTypes": [],
@@ -12074,35 +12176,6 @@
         126568
       ],
       "dbfIdGold": 64079,
-      "isToken": false,
-      "isBuddy": false
-    },
-    {
-      "id": 136053,
-      "cardId": "BG37_312",
-      "name": "Temple Keeper",
-      "nameZh": "神殿守卫",
-      "textZh": "<b>发动（0）：</b>直到下回合，使另一个随从获得2个随机<b><b>额外关键词</b></b>。",
-      "tier": 4,
-      "cardType": "minion",
-      "minionTypes": [],
-      "attack": 3,
-      "health": 5,
-      "attackGold": 6,
-      "healthGold": 10,
-      "manaCost": 0,
-      "keywords": [
-        "Activate"
-      ],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [],
-      "dbfIdGold": 136054,
       "isToken": false,
       "isBuddy": false
     },
@@ -12801,43 +12874,6 @@
       "isBuddy": false
     },
     {
-      "id": 134581,
-      "cardId": "BG37_035",
-      "name": "Dauntless Adventurer",
-      "nameZh": "无畏的冒险者",
-      "textZh": "<b>战吼：</b>本随从对一个友方野猪人使用2张<b>鲜血宝石</b>。<i>（你的战队中每有一个不同的<b>额外关键词</b>都会提升！）</i>",
-      "tier": 5,
-      "cardType": "minion",
-      "minionType": "Quilboar",
-      "minionTypes": [
-        "Quilboar"
-      ],
-      "attack": 4,
-      "health": 4,
-      "attackGold": 8,
-      "healthGold": 8,
-      "manaCost": 0,
-      "keywords": [
-        "Battlecry"
-      ],
-      "categories": [
-        "tavern"
-      ],
-      "isDuosOnly": false,
-      "isSolosOnly": false,
-      "isTimewarped": false,
-      "pool": true,
-      "childIds": [
-        130698,
-        130699,
-        130700,
-        70136
-      ],
-      "dbfIdGold": 134582,
-      "isToken": false,
-      "isBuddy": false
-    },
-    {
       "id": 135916,
       "cardId": "BG37_182",
       "name": "Defense Mechanism",
@@ -12874,16 +12910,16 @@
       "cardId": "BG36_762",
       "name": "Devilish Distractor",
       "nameZh": "恶魔干扰者",
-      "textZh": "每当你对本随从施放法术，使酒馆中的随从在本局对战中获得+1/+1。",
+      "textZh": "每当你对本随从施放法术，使酒馆中的随从在本局对战中获得+1/+2。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Demon",
       "minionTypes": [
         "Demon"
       ],
-      "attack": 5,
+      "attack": 4,
       "health": 8,
-      "attackGold": 10,
+      "attackGold": 8,
       "healthGold": 16,
       "manaCost": 0,
       "keywords": [],
@@ -13004,13 +13040,13 @@
       "cardId": "BG37_318",
       "name": "Eclectic Musician",
       "nameZh": "多面乐师",
-      "textZh": "在你的回合结束时，使每个类型的各一个友方随从获得+3/+3并提升此效果。",
+      "textZh": "在你的回合结束时，使每个类型的各一个友方随从获得+4/+3并提升此效果。",
       "tier": 5,
       "cardType": "minion",
       "minionTypes": [],
-      "attack": 6,
+      "attack": 8,
       "health": 6,
-      "attackGold": 12,
+      "attackGold": 16,
       "healthGold": 12,
       "manaCost": 0,
       "keywords": [
@@ -13135,7 +13171,7 @@
       "cardId": "BG37_033",
       "name": "Freedom Fighter",
       "nameZh": "自由斗士",
-      "textZh": "每当你购买消耗为（2）或以下的牌，使你的海盗获得+4/+4。",
+      "textZh": "每当你购买消耗为（2）或以下的牌，使你的海盗获得+5/+5。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Pirate",
@@ -13344,10 +13380,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 122738,
       "isToken": false,
@@ -13481,7 +13517,7 @@
       "cardId": "BGS_041",
       "name": "Kalecgos, Arcane Aspect",
       "nameZh": "奥术守护者卡雷苟斯",
-      "textZh": "在你触发一个<b>战吼</b>后，使你的龙获得+2/+2。",
+      "textZh": "在你触发一个<b>战吼</b>后，使你的龙获得+3/+3。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Dragon",
@@ -13601,7 +13637,7 @@
       "cardId": "BG37_324",
       "name": "Loti, Devilsaur Form",
       "nameZh": "罗缇，魔暴龙形态",
-      "textZh": "<b>使命：</b>一旦本随从造成60点伤害，随机获取一张等级7的随从牌。<i>（还剩60点！）</i>",
+      "textZh": "<b>使命：</b>一旦本随从造成40点伤害，随机获取一张等级7的随从牌。<i>（还剩40点！）</i>",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Beast",
@@ -13662,7 +13698,7 @@
       "cardId": "BG35_602",
       "name": "Lurking Leviathan",
       "nameZh": "深潜巨兽",
-      "textZh": "每当你召唤野兽时，使其获得+2攻击力并永久提升此效果。",
+      "textZh": "每当你召唤野兽时，使其获得+3攻击力并永久提升此效果。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Beast",
@@ -13670,9 +13706,9 @@
         "Beast"
       ],
       "attack": 3,
-      "health": 8,
+      "health": 9,
       "attackGold": 6,
-      "healthGold": 16,
+      "healthGold": 18,
       "manaCost": 0,
       "keywords": [],
       "categories": [
@@ -13754,7 +13790,7 @@
       "cardId": "BG24_003",
       "name": "Nether Drake",
       "nameZh": "虚空幼龙",
-      "textZh": "在你的回合结束时，使你的龙获得+2/+2并提升此效果。",
+      "textZh": "在你的回合结束时，使你的龙获得+2/+1并提升此效果。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Dragon",
@@ -13943,10 +13979,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 122563,
       "isToken": false,
@@ -13957,17 +13993,17 @@
       "cardId": "BG37_323",
       "name": "Ribbiting Magician",
       "nameZh": "蛙鸣魔法师",
-      "textZh": "<b>复仇（4）：</b>你的酒馆法术在本局对战中使随从额外获得+1/+2。",
+      "textZh": "<b>复仇（3）：</b>你的酒馆法术在本局对战中使随从额外获得+2/+1。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Beast",
       "minionTypes": [
         "Beast"
       ],
-      "attack": 4,
-      "health": 8,
-      "attackGold": 8,
-      "healthGold": 16,
+      "attack": 3,
+      "health": 9,
+      "attackGold": 6,
+      "healthGold": 18,
       "manaCost": 0,
       "keywords": [
         "Avenge"
@@ -14042,10 +14078,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 122567,
       "isToken": false,
@@ -14154,7 +14190,7 @@
       "cardId": "BG37_876",
       "name": "Shackled Shade",
       "nameZh": "被缚的影魔",
-      "textZh": "每当一个友方<b>亡语</b>随从死亡，你的亡灵在本局对战中拥有+2攻击力<i>（无论它们在哪）</i>。",
+      "textZh": "每当一个友方<b>亡语</b>随从死亡，你的亡灵在本局对战中拥有+3攻击力<i>（无论它们在哪）</i>。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Undead",
@@ -14504,6 +14540,35 @@
       "isBuddy": true
     },
     {
+      "id": 136053,
+      "cardId": "BG37_312",
+      "name": "Temple Keeper",
+      "nameZh": "神殿守卫",
+      "textZh": "<b>发动（0）：</b>直到下回合，使另一个随从获得2个随机<b><b>额外关键词</b></b>。",
+      "tier": 5,
+      "cardType": "minion",
+      "minionTypes": [],
+      "attack": 6,
+      "health": 8,
+      "attackGold": 12,
+      "healthGold": 16,
+      "manaCost": 0,
+      "keywords": [
+        "Activate"
+      ],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [],
+      "dbfIdGold": 136054,
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
       "id": 114486,
       "cardId": "BG26_867",
       "name": "Three Lil' Quilboar",
@@ -14531,10 +14596,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 114487,
       "isToken": false,
@@ -14577,7 +14642,7 @@
       "cardId": "BG30_124",
       "name": "Thundering Abomination",
       "nameZh": "雷鸣憎恶",
-      "textZh": "每当你召唤一个亡灵，永久获得+2/+2。<i>（如果放不下，改为+6/+6！）</i>",
+      "textZh": "每当你召唤一个亡灵，永久获得+3/+3。<i>（如果放不下，改为+9/+9！）</i>",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Undead",
@@ -14618,7 +14683,7 @@
       "health": 8,
       "attackGold": 16,
       "healthGold": 16,
-      "manaCost": 2,
+      "manaCost": 1,
       "keywords": [
         "Taunt",
         "Divine Shield",
@@ -14645,16 +14710,16 @@
       "cardId": "BG34_PreMadeChamp_083",
       "name": "Timewarped Anub'arak",
       "nameZh": "时空扭曲阿努巴拉克",
-      "textZh": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+3攻击力。",
+      "textZh": "在你使用一张亡灵牌后，在本局对战中，你的亡灵额外拥有+5攻击力。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Undead",
       "minionTypes": [
         "Undead"
       ],
-      "attack": 12,
+      "attack": 10,
       "health": 8,
-      "attackGold": 24,
+      "attackGold": 20,
       "healthGold": 16,
       "manaCost": 2,
       "keywords": [],
@@ -14767,17 +14832,17 @@
       "cardId": "BG34_PreMadeChamp_078",
       "name": "Timewarped Bandit",
       "nameZh": "时空扭曲强盗",
-      "textZh": "<b>发动（0）：</b>弃一张牌以使本随从对你的所有随从各使用4张<b>鲜血宝石</b>。",
+      "textZh": "<b>发动（0）：</b>弃一张牌以使本随从对你的所有随从各使用3张<b>鲜血宝石</b>。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Quilboar",
       "minionTypes": [
         "Quilboar"
       ],
-      "attack": 7,
-      "health": 13,
-      "attackGold": 14,
-      "healthGold": 26,
+      "attack": 8,
+      "health": 14,
+      "attackGold": 16,
+      "healthGold": 28,
       "manaCost": 1,
       "keywords": [
         "Activate"
@@ -14790,10 +14855,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 127874,
       "isToken": false,
@@ -14859,10 +14924,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 127389,
       "isToken": false,
@@ -14897,10 +14962,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 127392,
       "isToken": false,
@@ -14975,19 +15040,21 @@
       "cardId": "BG37_Giant_303",
       "name": "Timewarped Cage Gnawer",
       "nameZh": "时空扭曲啮笼鼠",
-      "textZh": "每当另一只友方野兽攻击时，施放戈德林的祝福。",
+      "textZh": "<b>复仇（3）：</b>施放\n戈德林的祝福。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Beast",
       "minionTypes": [
         "Beast"
       ],
-      "attack": 4,
+      "attack": 3,
       "health": 12,
-      "attackGold": 8,
+      "attackGold": 6,
       "healthGold": 24,
-      "manaCost": 2,
-      "keywords": [],
+      "manaCost": 1,
+      "keywords": [
+        "Avenge"
+      ],
       "categories": [
         "timewarped"
       ],
@@ -15198,17 +15265,17 @@
       "cardId": "BG37_Giant_528",
       "name": "Timewarped Converter",
       "nameZh": "时空扭曲转化者",
-      "textZh": "<b>亡语：</b>使你的<b>神明</b>获得+4/+4。<i>（在本局对战中你每弃掉一张牌都会提升！）</i>",
+      "textZh": "<b>亡语：</b>使你的<b>神明</b>获得+3/+3。<i>（在本局对战中你每弃掉一张牌都会提升！）</i>",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Aberration",
       "minionTypes": [
         "Aberration"
       ],
-      "attack": 7,
-      "health": 5,
-      "attackGold": 14,
-      "healthGold": 10,
+      "attack": 8,
+      "health": 6,
+      "attackGold": 16,
+      "healthGold": 12,
       "manaCost": 1,
       "keywords": [
         "Deathrattle"
@@ -15270,10 +15337,10 @@
       "minionTypes": [
         "Quilboar"
       ],
-      "attack": 5,
-      "health": 9,
-      "attackGold": 10,
-      "healthGold": 18,
+      "attack": 6,
+      "health": 13,
+      "attackGold": 12,
+      "healthGold": 26,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -15284,10 +15351,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 136134,
       "isToken": false,
@@ -15298,7 +15365,7 @@
       "cardId": "BG37_Giant_401",
       "name": "Timewarped Engineer",
       "nameZh": "时空扭曲高效机师",
-      "textZh": "<b>发动（3）：</b>触发所有友方回合结束效果。",
+      "textZh": "<b>发动（3）：</b>触发你的所有随从的回合结束效果。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Dragon",
@@ -15383,10 +15450,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 135905,
       "isToken": false,
@@ -15408,7 +15475,7 @@
       "health": 6,
       "attackGold": 12,
       "healthGold": 12,
-      "manaCost": 2,
+      "manaCost": 1,
       "keywords": [
         "Aura",
         "Battlecry"
@@ -15454,10 +15521,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 136136,
       "isToken": false,
@@ -15491,10 +15558,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 128118,
       "isToken": false,
@@ -15505,7 +15572,7 @@
       "cardId": "BG34_Giant_609",
       "name": "Timewarped Ghoul-acabra",
       "nameZh": "时空扭曲食尸卡布拉",
-      "textZh": "在你触发一个<b>亡语</b>后，使你的随从永久获得+3/+2。",
+      "textZh": "在你触发一个<b>亡语</b>后，使你的随从永久获得+4/+3。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Undead",
@@ -15514,9 +15581,9 @@
         "Beast"
       ],
       "attack": 6,
-      "health": 15,
+      "health": 14,
       "attackGold": 12,
-      "healthGold": 30,
+      "healthGold": 28,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -15583,7 +15650,7 @@
       "health": 12,
       "attackGold": 24,
       "healthGold": 24,
-      "manaCost": 1,
+      "manaCost": 2,
       "keywords": [
         "Deathrattle"
       ],
@@ -15765,7 +15832,7 @@
       "cardId": "BG34_PreMadeChamp_013",
       "name": "Timewarped Imp-filtrator",
       "nameZh": "时空扭曲小鬼渗透者",
-      "textZh": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+3/+3。<i>（还剩7枚！）</i>",
+      "textZh": "在你花掉7枚铸币后，使酒馆中的随从在本局对战中获得+4/+4。<i>（还剩7枚！）</i>",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Demon",
@@ -15773,9 +15840,9 @@
         "Demon"
       ],
       "attack": 13,
-      "health": 7,
+      "health": 8,
       "attackGold": 26,
-      "healthGold": 14,
+      "healthGold": 16,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -15795,7 +15862,7 @@
       "cardId": "BG34_Giant_120",
       "name": "Timewarped Interpreter",
       "nameZh": "时空扭曲解译者",
-      "textZh": "每当你使用或<b>磁力吸附</b>一个机械时，使你的机械获得+3/+3。",
+      "textZh": "每当你使用或<b>磁力吸附</b>一个机械时，使你的机械获得+6/+6。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Mech",
@@ -15803,9 +15870,9 @@
         "Mech"
       ],
       "attack": 6,
-      "health": 8,
+      "health": 6,
       "attackGold": 12,
-      "healthGold": 16,
+      "healthGold": 12,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -15825,7 +15892,7 @@
       "cardId": "BG34_PreMadeChamp_004",
       "name": "Timewarped Jungle King",
       "nameZh": "时空扭曲丛林狮王",
-      "textZh": "<b>潜行</b>。在你召唤一只野兽后，使其获得+4/+3。在你施放一个法术后提升。",
+      "textZh": "<b>潜行</b>。在你召唤一只野兽后，使其获得+4/+4。在你施放一个法术后提升。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Beast",
@@ -15833,9 +15900,9 @@
         "Beast"
       ],
       "attack": 8,
-      "health": 12,
+      "health": 11,
       "attackGold": 16,
-      "healthGold": 24,
+      "healthGold": 22,
       "manaCost": 2,
       "keywords": [
         "Stealth"
@@ -15857,17 +15924,17 @@
       "cardId": "BG37_Giant_526",
       "name": "Timewarped K'Thir",
       "nameZh": "时空扭曲克熙尔",
-      "textZh": "<b>发动（0）：</b>弃掉你的所有手牌。每弃掉一张，使你的随从获得+5/+5。",
+      "textZh": "<b>发动（0）：</b>弃掉你的所有手牌。每弃掉一张，使你的随从获得+3/+3。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Aberration",
       "minionTypes": [
         "Aberration"
       ],
-      "attack": 6,
-      "health": 7,
-      "attackGold": 12,
-      "healthGold": 14,
+      "attack": 7,
+      "health": 8,
+      "attackGold": 14,
+      "healthGold": 16,
       "manaCost": 2,
       "keywords": [
         "Activate"
@@ -15889,17 +15956,17 @@
       "cardId": "BG34_Giant_313",
       "name": "Timewarped Kil'jaeden",
       "nameZh": "时空扭曲基尔加丹",
-      "textZh": "每当酒馆<b><b>刷新</b></b>，酒馆额外提供两个具有+7/+7的恶魔。<i>（每回合都会升级！）</i>",
+      "textZh": "每当酒馆<b><b>刷新</b></b>，酒馆额外提供两个具有+11/+11的恶魔。<i>（每回合都会升级！）</i>",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Demon",
       "minionTypes": [
         "Demon"
       ],
-      "attack": 7,
-      "health": 7,
-      "attackGold": 14,
-      "healthGold": 14,
+      "attack": 11,
+      "health": 11,
+      "attackGold": 22,
+      "healthGold": 22,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -15943,10 +16010,10 @@
       "isTimewarped": true,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 127878,
       "isToken": false,
@@ -16087,7 +16154,7 @@
       "cardId": "BG37_Giant_502",
       "name": "Timewarped Mosher",
       "nameZh": "时空扭曲摇滚堕落者",
-      "textZh": "<b>坚韧</b>。<b>发动（1）：</b>使另一个恶魔获得+15生命值和<b>坚韧</b>。",
+      "textZh": "<b>坚韧</b>。<b>发动（1）：</b>使另一个恶魔获得+30生命值和<b>坚韧</b>。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Demon",
@@ -16095,9 +16162,9 @@
         "Demon"
       ],
       "attack": 10,
-      "health": 11,
+      "health": 12,
       "attackGold": 20,
-      "healthGold": 22,
+      "healthGold": 24,
       "manaCost": 2,
       "keywords": [
         "Activate"
@@ -16387,7 +16454,7 @@
       "health": 8,
       "attackGold": 16,
       "healthGold": 16,
-      "manaCost": 2,
+      "manaCost": 1,
       "keywords": [
         "Activate"
       ],
@@ -16440,17 +16507,17 @@
       "cardId": "BG34_Giant_032",
       "name": "Timewarped Nomi",
       "nameZh": "时空扭曲诺米",
-      "textZh": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+5/+5。",
+      "textZh": "在你使用一张元素牌后，使酒馆中的随从在本局对战中获得+6/+6。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Elemental",
       "minionTypes": [
         "Elemental"
       ],
-      "attack": 10,
-      "health": 10,
-      "attackGold": 20,
-      "healthGold": 20,
+      "attack": 9,
+      "health": 9,
+      "attackGold": 18,
+      "healthGold": 18,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -16470,16 +16537,16 @@
       "cardId": "BG34_PreMadeChamp_011",
       "name": "Timewarped Overfiend",
       "nameZh": "时空扭曲大恶魔",
-      "textZh": "在你购买一张牌后，使你的恶魔获得+4/+4。",
+      "textZh": "在你购买一张牌后，使你的恶魔获得+5/+5。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Demon",
       "minionTypes": [
         "Demon"
       ],
-      "attack": 7,
+      "attack": 5,
       "health": 13,
-      "attackGold": 14,
+      "attackGold": 10,
       "healthGold": 26,
       "manaCost": 1,
       "keywords": [],
@@ -16532,17 +16599,17 @@
       "cardId": "BG34_Giant_327",
       "name": "Timewarped Peggy",
       "nameZh": "时空扭曲佩吉",
-      "textZh": "每当一张卡牌被置入你的手牌，使你的海盗获得+1/+1。",
+      "textZh": "每当一张卡牌被置入你的手牌，使你的海盗获得+2/+3。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Pirate",
       "minionTypes": [
         "Pirate"
       ],
-      "attack": 9,
-      "health": 5,
-      "attackGold": 18,
-      "healthGold": 10,
+      "attack": 8,
+      "health": 4,
+      "attackGold": 16,
+      "healthGold": 8,
       "manaCost": 2,
       "keywords": [],
       "categories": [
@@ -16694,16 +16761,16 @@
       "cardId": "BG34_PreMadeChamp_065",
       "name": "Timewarped Raider",
       "nameZh": "时空扭曲劫掠者",
-      "textZh": "在你使用一张等级4或以上的牌后，使你的海盗获得+3/+2。",
+      "textZh": "在你使用一张等级4或以上的牌后，使你的海盗获得+5/+4。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Pirate",
       "minionTypes": [
         "Pirate"
       ],
-      "attack": 14,
+      "attack": 13,
       "health": 6,
-      "attackGold": 28,
+      "attackGold": 26,
       "healthGold": 12,
       "manaCost": 2,
       "keywords": [],
@@ -16756,7 +16823,7 @@
       "cardId": "BG37_Giant_823",
       "name": "Timewarped Sabercat",
       "nameZh": "时空扭曲刃豹",
-      "textZh": "每当一个友方<b>亡语</b>随从死亡，在本局对战中，你的酒馆法术使随从额外获得+1攻击力。",
+      "textZh": "每当一个友方<b>亡语</b>随从死亡，在本局对战中，你的酒馆法术使随从额外获得+2攻击力。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Beast",
@@ -16764,9 +16831,9 @@
         "Beast"
       ],
       "attack": 10,
-      "health": 6,
+      "health": 7,
       "attackGold": 20,
-      "healthGold": 12,
+      "healthGold": 14,
       "manaCost": 1,
       "keywords": [],
       "categories": [
@@ -16847,7 +16914,7 @@
       "cardId": "BG34_Giant_110",
       "name": "Timewarped Sea Glass",
       "nameZh": "时空扭曲海玻璃",
-      "textZh": "<b>圣盾</b>。<b>进击：</b>本随从的属性值翻倍。<i>（每场战斗限2次。）</i>",
+      "textZh": "<b>进击：</b>本随从的属性值翻倍。<i>（每场战斗限2次。）</i>",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Elemental",
@@ -16860,7 +16927,6 @@
       "healthGold": 16,
       "manaCost": 1,
       "keywords": [
-        "Divine Shield",
         "Rally"
       ],
       "categories": [
@@ -16974,17 +17040,17 @@
       "cardId": "BG37_Giant_531",
       "name": "Timewarped Spawn of N'Zoth",
       "nameZh": "时空扭曲恩佐斯的子嗣",
-      "textZh": "<b>亡语：</b>使你的<b>神明</b>获得本随从的最大属性值。",
+      "textZh": "<b>亡语：</b>使你的<b>神明</b>获得本随从的最大攻击力。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Aberration",
       "minionTypes": [
         "Aberration"
       ],
-      "attack": 7,
-      "health": 7,
-      "attackGold": 14,
-      "healthGold": 14,
+      "attack": 8,
+      "health": 8,
+      "attackGold": 16,
+      "healthGold": 16,
       "manaCost": 2,
       "keywords": [
         "Deathrattle"
@@ -17006,16 +17072,16 @@
       "cardId": "BG34_PreMadeChamp_049",
       "name": "Timewarped Squallfin",
       "nameZh": "时空扭曲惊涛鱼人",
-      "textZh": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+2/+2。",
+      "textZh": "在你使用一张鱼人牌后，使你手牌中和场上的随从获得+3/+2。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Murloc",
       "minionTypes": [
         "Murloc"
       ],
-      "attack": 6,
+      "attack": 5,
       "health": 14,
-      "attackGold": 12,
+      "attackGold": 10,
       "healthGold": 28,
       "manaCost": 2,
       "keywords": [],
@@ -17082,7 +17148,7 @@
       "health": 8,
       "attackGold": 16,
       "healthGold": 16,
-      "manaCost": 2,
+      "manaCost": 1,
       "keywords": [
         "Divine Shield",
         "End of Turn"
@@ -17251,7 +17317,7 @@
       "health": 5,
       "attackGold": 10,
       "healthGold": 10,
-      "manaCost": 1,
+      "manaCost": 2,
       "keywords": [
         "Deathrattle",
         "Battlecry"
@@ -17503,7 +17569,7 @@
       "health": 3,
       "attackGold": 18,
       "healthGold": 6,
-      "manaCost": 1,
+      "manaCost": 2,
       "keywords": [
         "Taunt",
         "Deathrattle"
@@ -17597,17 +17663,17 @@
       "cardId": "BG35_152",
       "name": "Void Pup Trainer",
       "nameZh": "虚空幼犬训练师",
-      "textZh": "<b>战吼：</b>在本局对战中，使酒馆中等级3或以下的随从获得+3/+3。",
+      "textZh": "<b>战吼：</b>在本局对战中，使酒馆中等级3或以下的随从获得+5/+5。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Demon",
       "minionTypes": [
         "Demon"
       ],
-      "attack": 7,
-      "health": 7,
-      "attackGold": 14,
-      "healthGold": 14,
+      "attack": 5,
+      "health": 5,
+      "attackGold": 10,
+      "healthGold": 10,
       "manaCost": 0,
       "keywords": [
         "Battlecry"
@@ -17661,16 +17727,16 @@
       "cardId": "BG37_034",
       "name": "Voidtouched Geopriestess",
       "nameZh": "虚触大地祭司",
-      "textZh": "每当一个友方随从获得一个<b>额外关键词</b>，本随从对你的所有随从各使用2张<b>鲜血宝石</b>。",
+      "textZh": "每当一个友方随从获得一个<b>额外关键词</b>，本随从对你的其他随从各使用2张<b>鲜血宝石</b>。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Quilboar",
       "minionTypes": [
         "Quilboar"
       ],
-      "attack": 5,
+      "attack": 6,
       "health": 7,
-      "attackGold": 10,
+      "attackGold": 12,
       "healthGold": 14,
       "manaCost": 0,
       "keywords": [],
@@ -17682,10 +17748,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 134580,
       "isToken": false,
@@ -17696,7 +17762,7 @@
       "cardId": "BG37_883",
       "name": "Wave Watcher",
       "nameZh": "观潮元素",
-      "textZh": "在你的回合结束时，使你的元素获得+3/+3。你的战队中每有一个不同的<b>额外关键词</b>，重复一次。",
+      "textZh": "在你的回合结束时，使你的元素获得+4/+3。你的战队中每有一个不同的<b>额外关键词</b>，重复一次。",
       "tier": 5,
       "cardType": "minion",
       "minionType": "Elemental",
@@ -17704,9 +17770,9 @@
         "Elemental"
       ],
       "attack": 4,
-      "health": 8,
+      "health": 9,
       "attackGold": 8,
-      "healthGold": 16,
+      "healthGold": 18,
       "manaCost": 0,
       "keywords": [
         "End of Turn"
@@ -17874,10 +17940,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 122565,
       "isToken": false,
@@ -17919,7 +17985,7 @@
       "cardId": "BG30_129",
       "name": "Catacomb Crasher",
       "nameZh": "古墓捣蛋鬼",
-      "textZh": "每当你即将召唤放不下的随从，使你的随从永久获得+2/+2。",
+      "textZh": "每当你即将召唤放不下的随从，使你的随从永久获得+3/+2。",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Undead",
@@ -18044,7 +18110,7 @@
       "cardId": "BG37_888",
       "name": "Desert Duelist",
       "nameZh": "沙漠决斗者",
-      "textZh": "每当一个友方元素获得一个<b>额外关键词</b>，使你的随从获得+6/+6。",
+      "textZh": "每当一个友方随从获得一个<b>额外关键词</b>，使你的随从获得+6/+6。",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Elemental",
@@ -18074,7 +18140,7 @@
       "cardId": "BG35_431",
       "name": "Earthsong Shaman",
       "nameZh": "大地之歌萨满祭司",
-      "textZh": "<b>风怒</b>。在你的回合结束时，本随从对你的所有随从各使用一张<b>鲜血宝石</b>。本随从每拥有一个<b>额外关键词</b>，重复一次。",
+      "textZh": "<b>风怒</b>。在你的回合结束时，本随从对你的其他随从各使用一张<b>鲜血宝石</b>。本随从每拥有一个<b>额外关键词</b>，重复一次。",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Quilboar",
@@ -18082,9 +18148,9 @@
         "Quilboar"
       ],
       "attack": 4,
-      "health": 5,
+      "health": 8,
       "attackGold": 8,
-      "healthGold": 10,
+      "healthGold": 16,
       "manaCost": 0,
       "keywords": [
         "Windfury"
@@ -18097,10 +18163,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 130150,
       "isToken": false,
@@ -18111,17 +18177,17 @@
       "cardId": "BG37_328",
       "name": "Elder Moonbeast",
       "nameZh": "年迈的枭兽",
-      "textZh": "每当你对本随从施放法术，使你的野兽在本局对战中获得+2/+2<i>（无论它们在哪）。</i>",
+      "textZh": "每当你对本随从施放法术，使你的野兽在本局对战中获得+3/+3<i>（无论它们在哪）。</i>",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Beast",
       "minionTypes": [
         "Beast"
       ],
-      "attack": 9,
-      "health": 9,
-      "attackGold": 18,
-      "healthGold": 18,
+      "attack": 12,
+      "health": 8,
+      "attackGold": 24,
+      "healthGold": 16,
       "manaCost": 0,
       "keywords": [],
       "categories": [
@@ -18268,17 +18334,17 @@
       "cardId": "BGS_018",
       "name": "Goldrinn, the Great Wolf",
       "nameZh": "巨狼戈德林",
-      "textZh": "<b>亡语：</b>在本局对战中，你的野兽拥有+5/+5<i>（无论它们在哪）</i>。",
+      "textZh": "<b>亡语：</b>在本局对战中，你的野兽拥有+6/+6<i>（无论它们在哪）</i>。",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Beast",
       "minionTypes": [
         "Beast"
       ],
-      "attack": 5,
-      "health": 5,
-      "attackGold": 10,
-      "healthGold": 10,
+      "attack": 6,
+      "health": 6,
+      "attackGold": 12,
+      "healthGold": 12,
       "manaCost": 0,
       "keywords": [
         "Deathrattle"
@@ -18330,16 +18396,16 @@
       "cardId": "BG37_014",
       "name": "Land Upheaver",
       "nameZh": "裂地元素",
-      "textZh": "<b>亡语：</b>使你的元素获得+2/+2。<i>（在本局对战中，你每使用过一张元素牌都会提升！）</i>",
+      "textZh": "<b>亡语：</b>使你的元素获得+3/+2。<i>（在本局对战中，你每使用过一张元素牌都会提升！）</i>",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Elemental",
       "minionTypes": [
         "Elemental"
       ],
-      "attack": 8,
+      "attack": 9,
       "health": 3,
-      "attackGold": 16,
+      "attackGold": 18,
       "healthGold": 6,
       "manaCost": 0,
       "keywords": [
@@ -18362,7 +18428,7 @@
       "cardId": "BG37_178",
       "name": "Light Generator",
       "nameZh": "明光生成机",
-      "textZh": "在一个友方随从失去<b>圣盾</b>后，你的酒馆法术在本局对战中使随从额外获得+1攻击力。",
+      "textZh": "在一个友方随从失去<b>圣盾</b>后，你的酒馆法术在本局对战中使随从额外获得+2攻击力。",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Mech",
@@ -18415,10 +18481,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 117493,
       "isToken": false,
@@ -18574,10 +18640,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 80773,
       "isToken": false,
@@ -18622,17 +18688,17 @@
       "cardId": "BG33_823",
       "name": "Sky Admiral Rogers",
       "nameZh": "空军上将罗杰斯",
-      "textZh": "在你花掉9枚铸币后，随机获取一张<b>悬赏令</b>。<i>（还剩9枚！）</i>",
+      "textZh": "在你花掉10枚铸币后，随机获取一张<b>悬赏令</b>。<i>（还剩10枚！）</i>",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Pirate",
       "minionTypes": [
         "Pirate"
       ],
-      "attack": 4,
-      "health": 5,
-      "attackGold": 8,
-      "healthGold": 10,
+      "attack": 6,
+      "health": 10,
+      "attackGold": 12,
+      "healthGold": 20,
       "manaCost": 0,
       "keywords": [],
       "categories": [
@@ -18689,7 +18755,7 @@
       "cardId": "BG37_173",
       "name": "Surging Sanctifier",
       "nameZh": "电涌圣洁庇护机",
-      "textZh": "在你对本随从施放法术后，施放圣洁庇护。",
+      "textZh": "<b>圣盾</b>。在你对本随从施放法术后，施放圣洁庇护。",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Mech",
@@ -18701,7 +18767,9 @@
       "attackGold": 8,
       "healthGold": 16,
       "manaCost": 0,
-      "keywords": [],
+      "keywords": [
+        "Divine Shield"
+      ],
       "categories": [
         "tavern"
       ],
@@ -18784,17 +18852,17 @@
       "cardId": "BG36_109",
       "name": "The Shadow of Doubt",
       "nameZh": "疑之影",
-      "textZh": "每当一张牌被置入你的手牌，使你的<b>神明</b>获得+4/+5。",
+      "textZh": "每当一张牌被置入你的手牌，使你的<b>神明</b>获得+5/+5。",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Aberration",
       "minionTypes": [
         "Aberration"
       ],
-      "attack": 6,
-      "health": 8,
-      "attackGold": 12,
-      "healthGold": 16,
+      "attack": 10,
+      "health": 10,
+      "attackGold": 20,
+      "healthGold": 20,
       "manaCost": 0,
       "keywords": [],
       "categories": [
@@ -18941,7 +19009,7 @@
       "cardId": "BG33_826",
       "name": "Wizened Captain",
       "nameZh": "老迈的船长",
-      "textZh": "每当你释放一个酒馆法术，使你的海盗获得+3/+2。",
+      "textZh": "每当你施放一个酒馆法术，使你的海盗获得+3/+2。",
       "tier": 6,
       "cardType": "minion",
       "minionType": "Pirate",
@@ -19351,7 +19419,7 @@
       "cardId": "BG34_950",
       "name": "Stone Age Slab",
       "nameZh": "石器时代顽石",
-      "textZh": "<b>发动（0）：</b>使你在本回合中购买的下一个随从获得+20/+20并使其属性值翻倍。",
+      "textZh": "<b>发动（0）：</b>使你在本回合中购买的下一个随从获得+30/+30并使其属性值翻倍。",
       "tier": 7,
       "cardType": "minion",
       "minionType": "Elemental",
@@ -19383,17 +19451,17 @@
       "cardId": "BG34_320",
       "name": "The Last One Standing",
       "nameZh": "最后的生物",
-      "textZh": "<b>进击：</b>使每个类型的各一个友方随从永久获得+10/+10并提升此效果。",
+      "textZh": "<b>进击：</b>使每个类型的各一个友方随从永久获得+8/+8并提升此效果。",
       "tier": 7,
       "cardType": "minion",
       "minionType": "All",
       "minionTypes": [
         "All"
       ],
-      "attack": 10,
-      "health": 10,
-      "attackGold": 20,
-      "healthGold": 20,
+      "attack": 8,
+      "health": 8,
+      "attackGold": 16,
+      "healthGold": 16,
       "manaCost": 0,
       "keywords": [
         "Rally"
@@ -20239,8 +20307,8 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        127731,
         120021,
+        127731,
         133371
       ],
       "isToken": false,
@@ -20525,11 +20593,11 @@
         63600,
         126800,
         126808,
-        127132,
         103688,
         104538,
-        80740,
+        127132,
         122213,
+        80740,
         72071,
         65232,
         102075
@@ -20796,8 +20864,8 @@
       "pool": true,
       "childIds": [
         120275,
-        118684,
-        120333
+        120333,
+        118684
       ],
       "isToken": false,
       "isBuddy": false
@@ -20826,8 +20894,8 @@
       "pool": true,
       "childIds": [
         120275,
-        118684,
-        120333
+        120333,
+        118684
       ],
       "isToken": false,
       "isBuddy": false
@@ -20856,8 +20924,8 @@
       "pool": true,
       "childIds": [
         120275,
-        118684,
-        120333
+        120333,
+        118684
       ],
       "isToken": false,
       "isBuddy": false
@@ -21455,10 +21523,10 @@
       "pool": true,
       "childIds": [
         77815,
-        122516,
         122175,
         122177,
         122179,
+        122516,
         136304
       ],
       "isToken": false,
@@ -21488,10 +21556,10 @@
       "pool": true,
       "childIds": [
         77815,
-        122516,
         122175,
         122177,
         122179,
+        122516,
         136304
       ],
       "isToken": false,
@@ -21521,10 +21589,10 @@
       "pool": true,
       "childIds": [
         77815,
-        122516,
         122175,
         122177,
         122179,
+        122516,
         136304
       ],
       "isToken": false,
@@ -22222,10 +22290,10 @@
       "pool": true,
       "childIds": [
         77815,
-        122516,
         122175,
         122177,
         122179,
+        122516,
         136304
       ],
       "isToken": false,
@@ -22255,8 +22323,8 @@
       "pool": true,
       "childIds": [
         120213,
-        132985,
         126631,
+        132985,
         127968,
         113102
       ],
@@ -22286,8 +22354,8 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        128003,
-        120662
+        120662,
+        128003
       ],
       "isToken": false,
       "isBuddy": false
@@ -22682,7 +22750,7 @@
       "cardId": "BG37_900",
       "name": "Unholy Ritual",
       "nameZh": "邪恶仪式",
-      "textZh": "使一个亡灵获得“<b>亡语：</b>召唤两个1/1的骷髅。”",
+      "textZh": "使一个亡灵获得“<b>亡语：</b>召唤一个1/1的骷髅。”",
       "tier": 3,
       "cardType": "spell",
       "minionTypes": [],
@@ -22731,10 +22799,10 @@
       "pool": true,
       "childIds": [
         77815,
-        122516,
         122175,
         122177,
         122179,
+        122516,
         136304
       ],
       "isToken": false,
@@ -22848,6 +22916,34 @@
       "pool": true,
       "childIds": [
         118684
+      ],
+      "isToken": false,
+      "isBuddy": false
+    },
+    {
+      "id": 130311,
+      "cardId": "BG35_911",
+      "name": "Arcane Absorption",
+      "nameZh": "奥术吸收",
+      "textZh": "使一个友方元素获得酒馆中生命值最高的随从的一半\n属性值。",
+      "tier": 4,
+      "cardType": "spell",
+      "minionTypes": [],
+      "attack": 0,
+      "health": 0,
+      "attackGold": 0,
+      "healthGold": 0,
+      "manaCost": 1,
+      "keywords": [],
+      "categories": [
+        "tavern"
+      ],
+      "isDuosOnly": false,
+      "isSolosOnly": false,
+      "isTimewarped": false,
+      "pool": true,
+      "childIds": [
+        130294
       ],
       "isToken": false,
       "isBuddy": false
@@ -22970,7 +23066,7 @@
       "cardId": "BG34_444",
       "name": "Easterly Winds",
       "nameZh": "乘借东风",
-      "textZh": "在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+9/+9。",
+      "textZh": "在本局对战中，在酒馆<b>刷新</b>后，使酒馆中一个随机随从获得+10/+10。",
       "tier": 4,
       "cardType": "spell",
       "minionTypes": [],
@@ -23097,10 +23193,10 @@
       "pool": true,
       "childIds": [
         126671,
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "isToken": false,
       "isBuddy": false
@@ -23136,7 +23232,7 @@
       "cardId": "BG37_320",
       "name": "Goldrinn's Blessing",
       "nameZh": "戈德林的祝福",
-      "textZh": "在本局对战中，你的野兽拥有+1/+1<i>（无论它们在哪）。</i>",
+      "textZh": "在本局对战中，你的野兽拥有+2/+2<i>（无论它们在哪）。</i>",
       "tier": 4,
       "cardType": "spell",
       "minionTypes": [],
@@ -23156,8 +23252,8 @@
       "childIds": [
         128111,
         136108,
-        136127,
         136238,
+        136127,
         136232
       ],
       "isToken": false,
@@ -23358,7 +23454,7 @@
       "cardId": "BG33_817",
       "name": "Sanctify",
       "nameZh": "圣洁庇护",
-      "textZh": "使你具有<b>圣盾</b>的随从获得+4\n攻击力。",
+      "textZh": "使你具有<b>圣盾</b>的随从获得+4/+2。",
       "tier": 4,
       "cardType": "spell",
       "minionTypes": [],
@@ -24089,7 +24185,7 @@
       "cardId": "BG34_Treasure_933",
       "name": "Timewarped Evolution",
       "nameZh": "时空扭曲异变",
-      "textZh": "选择一个随从，将其变形成为你<b>发现</b>的等级6的随从。将其属性值变为30/30。",
+      "textZh": "选择一个随从，将其变形成为你<b>发现</b>的等级6的随从。将其属性值变为40/40。",
       "tier": 5,
       "cardType": "spell",
       "minionTypes": [],
@@ -24617,7 +24713,7 @@
       "health": 0,
       "attackGold": 0,
       "healthGold": 0,
-      "manaCost": 4,
+      "manaCost": 5,
       "keywords": [],
       "categories": [
         "tavern"
@@ -24685,10 +24781,10 @@
       "childIds": [
         118684,
         120261,
-        120309,
         120297,
-        120310,
         120298,
+        120309,
+        120310,
         120311,
         120312
       ],
@@ -24720,10 +24816,10 @@
       "childIds": [
         118684,
         120261,
-        120309,
         120297,
-        120310,
         120298,
+        120309,
+        120310,
         120311,
         120312
       ],
@@ -25326,11 +25422,11 @@
       "isBuddy": false
     },
     {
-      "id": 130698,
-      "cardId": "BG20_GEM_DivineShield",
+      "id": 70136,
+      "cardId": "BG20_GEM",
       "name": "Blood Gem",
       "nameZh": "鲜血宝石",
-      "textZh": "使一个随从获得+1/+1。如果该随从是野猪人，还会使其获得<b>圣盾</b>。",
+      "textZh": "使一个随从获得+1/+1。",
       "cardType": "spell",
       "minionTypes": [],
       "attack": 0,
@@ -25347,38 +25443,35 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
+        72652,
         71459,
         100580,
         100997,
-        126974,
         101594,
-        127096,
         114486,
-        127166,
-        127430,
-        127431,
         103722,
         77478,
         104764,
         104766,
         104768,
         104957,
-        127868,
-        127877,
         116182,
         116188,
         116195,
-        128114,
-        128117,
+        117492,
         112882,
-        130145,
-        130149,
-        130151,
-        130153,
-        130157,
         113152,
         113154,
-        117492,
+        126974,
+        127096,
+        127166,
+        120031,
+        120033,
+        120035,
+        120708,
+        120710,
+        127430,
+        127431,
         70143,
         70144,
         70147,
@@ -25393,38 +25486,42 @@
         70176,
         70179,
         70188,
-        120031,
-        120033,
-        120035,
-        80755,
-        80756,
-        120708,
-        120710,
         122098,
-        132320,
         122562,
         122564,
         122566,
         122568,
         122737,
+        127868,
+        127877,
+        128114,
+        128117,
+        126238,
+        80755,
+        80756,
+        126464,
+        126583,
+        130157,
+        130145,
+        130149,
+        130151,
+        130153,
+        132320,
         132630,
         132929,
-        126464,
-        126238,
-        126583,
-        134423,
         134579,
+        134423,
         134581,
         134585,
         135904,
-        136133,
-        136135,
         135964,
         135966,
-        75484,
+        136133,
+        136135,
         97115,
-        98946,
+        75484,
         98930,
+        98946,
         126676,
         113907,
         113908,
@@ -25440,26 +25537,26 @@
         133474,
         115225,
         115253,
+        117856,
         111476,
         111512,
         111514,
         112013,
         112398,
         113096,
-        117856,
+        120156,
+        120146,
+        120147,
+        121038,
+        121044,
+        121126,
+        121132,
         130900,
         130902,
         130904,
         130905,
         130906,
         131275,
-        120146,
-        120156,
-        120147,
-        121044,
-        121126,
-        121038,
-        121132,
         134437,
         104842
       ],
@@ -25491,35 +25588,31 @@
         71459,
         100580,
         100997,
-        126974,
         101594,
-        127096,
         114486,
-        127166,
-        127430,
-        127431,
         103722,
         77478,
         104764,
         104766,
         104768,
         104957,
-        127868,
-        127877,
         116182,
         116188,
         116195,
-        128114,
-        128117,
+        117492,
         112882,
-        130145,
-        130149,
-        130151,
-        130153,
-        130157,
         113152,
         113154,
-        117492,
+        126974,
+        127096,
+        127166,
+        120031,
+        120033,
+        120035,
+        120708,
+        120710,
+        127430,
+        127431,
         70143,
         70144,
         70147,
@@ -25534,38 +25627,42 @@
         70176,
         70179,
         70188,
-        120031,
-        120033,
-        120035,
-        80755,
-        80756,
-        120708,
-        120710,
         122098,
-        132320,
         122562,
         122564,
         122566,
         122568,
         122737,
+        127868,
+        127877,
+        128114,
+        128117,
+        126238,
+        80755,
+        80756,
+        126464,
+        126583,
+        130157,
+        130145,
+        130149,
+        130151,
+        130153,
+        132320,
         132630,
         132929,
-        126464,
-        126238,
-        126583,
-        134423,
         134579,
+        134423,
         134581,
         134585,
         135904,
-        136133,
-        136135,
         135964,
         135966,
-        75484,
+        136133,
+        136135,
         97115,
-        98946,
+        75484,
         98930,
+        98946,
         126676,
         113907,
         113908,
@@ -25581,26 +25678,26 @@
         133474,
         115225,
         115253,
+        117856,
         111476,
         111512,
         111514,
         112013,
         112398,
         113096,
-        117856,
+        120156,
+        120146,
+        120147,
+        121038,
+        121044,
+        121126,
+        121132,
         130900,
         130902,
         130904,
         130905,
         130906,
         131275,
-        120146,
-        120156,
-        120147,
-        121044,
-        121126,
-        121038,
-        121132,
         134437,
         104842
       ],
@@ -25608,11 +25705,11 @@
       "isBuddy": false
     },
     {
-      "id": 70136,
-      "cardId": "BG20_GEM",
+      "id": 130698,
+      "cardId": "BG20_GEM_DivineShield",
       "name": "Blood Gem",
       "nameZh": "鲜血宝石",
-      "textZh": "使一个随从获得+1/+1。",
+      "textZh": "使一个随从获得+1/+1。如果该随从是野猪人，还会使其获得<b>圣盾</b>。",
       "cardType": "spell",
       "minionTypes": [],
       "attack": 0,
@@ -25629,39 +25726,34 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        72652,
         71459,
         100580,
         100997,
-        126974,
         101594,
-        127096,
         114486,
-        127166,
-        127430,
-        127431,
         103722,
         77478,
         104764,
         104766,
         104768,
         104957,
-        127868,
-        127877,
         116182,
         116188,
         116195,
-        128114,
-        128117,
+        117492,
         112882,
-        130145,
-        130149,
-        130151,
-        130153,
-        130157,
         113152,
         113154,
-        117492,
+        126974,
+        127096,
+        127166,
+        120031,
+        120033,
+        120035,
+        120708,
+        120710,
+        127430,
+        127431,
         70143,
         70144,
         70147,
@@ -25676,38 +25768,42 @@
         70176,
         70179,
         70188,
-        120031,
-        120033,
-        120035,
-        80755,
-        80756,
-        120708,
-        120710,
         122098,
-        132320,
         122562,
         122564,
         122566,
         122568,
         122737,
+        127868,
+        127877,
+        128114,
+        128117,
+        126238,
+        80755,
+        80756,
+        126464,
+        126583,
+        130157,
+        130145,
+        130149,
+        130151,
+        130153,
+        132320,
         132630,
         132929,
-        126464,
-        126238,
-        126583,
-        134423,
         134579,
+        134423,
         134581,
         134585,
         135904,
-        136133,
-        136135,
         135964,
         135966,
-        75484,
+        136133,
+        136135,
         97115,
-        98946,
+        75484,
         98930,
+        98946,
         126676,
         113907,
         113908,
@@ -25723,26 +25819,26 @@
         133474,
         115225,
         115253,
+        117856,
         111476,
         111512,
         111514,
         112013,
         112398,
         113096,
-        117856,
+        120156,
+        120146,
+        120147,
+        121038,
+        121044,
+        121126,
+        121132,
         130900,
         130902,
         130904,
         130905,
         130906,
         131275,
-        120146,
-        120156,
-        120147,
-        121044,
-        121126,
-        121038,
-        121132,
         134437,
         104842
       ],
@@ -25967,20 +26063,20 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "isToken": false,
       "isBuddy": false
     },
     {
-      "id": 94063,
-      "cardId": "TB_BaconShop_HP_080t",
+      "id": 120497,
+      "cardId": "BG28_521t",
       "name": "Consolation Coin",
       "nameZh": "补贴铸币",
-      "textZh": "获得1枚铸币。<i>（你的对手没有随从。）</i>",
+      "textZh": "获得1枚铸币。<i>（该类型中没有有效随从。）</i>",
       "cardType": "spell",
       "minionTypes": [],
       "attack": 0,
@@ -26001,11 +26097,11 @@
       "isBuddy": false
     },
     {
-      "id": 120497,
-      "cardId": "BG28_521t",
+      "id": 94063,
+      "cardId": "TB_BaconShop_HP_080t",
       "name": "Consolation Coin",
       "nameZh": "补贴铸币",
-      "textZh": "获得1枚铸币。<i>（该类型中没有有效随从。）</i>",
+      "textZh": "获得1枚铸币。<i>（你的对手没有随从。）</i>",
       "cardType": "spell",
       "minionTypes": [],
       "attack": 0,
@@ -26282,10 +26378,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 113909,
       "isToken": false,
@@ -26550,10 +26646,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "dbfIdGold": 113910,
       "isToken": false,
@@ -27132,12 +27228,12 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
+        132762,
         132756,
         132758,
-        132762,
         136278,
-        133714,
-        133341
+        133341,
+        133714
       ],
       "isToken": false,
       "isBuddy": false
@@ -27515,8 +27611,8 @@
         102094,
         66460,
         127965,
-        130856,
         80434,
+        130856,
         117860,
         102093,
         102459
@@ -28202,23 +28298,23 @@
       "childIds": [
         104983,
         104985,
-        129164,
         68130,
         126533,
-        127182,
+        129164,
         113128,
+        127182,
         119996,
         123075,
-        132923,
         126522,
+        132923,
         64484,
         132441,
-        130830,
         117933,
+        130830,
         134748,
-        102075,
         102090,
         102093,
+        102075,
         102987,
         102988,
         128740,
@@ -28253,22 +28349,22 @@
       "childIds": [
         104983,
         104985,
-        129164,
         68130,
         126533,
-        127182,
+        129164,
         113128,
+        127182,
         119996,
         123075,
-        132923,
         126522,
+        132923,
         132441,
-        130830,
         117933,
+        130830,
         134748,
-        102075,
         102090,
         102093,
+        102075,
         102987,
         102988,
         128740,
@@ -28303,22 +28399,22 @@
       "childIds": [
         104983,
         104985,
-        129164,
         68130,
         126533,
-        127182,
+        129164,
         113128,
+        127182,
         119996,
         123075,
-        132923,
         126522,
+        132923,
         132441,
-        130830,
         117933,
+        130830,
         134748,
-        102075,
         102090,
         102093,
+        102075,
         102987,
         102988,
         128740,
@@ -28474,7 +28570,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 15,
+      "armor": 13,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -28485,15 +28581,15 @@
         102495,
         103809,
         106657,
-        128099,
         118399,
-        82516,
+        128099,
         133733,
-        135955,
         95328,
+        82516,
+        135955,
         75166,
-        99059,
         98804,
+        99059,
         77774
       ],
       "companionId": 77774,
@@ -28524,8 +28620,8 @@
         88940,
         107785,
         80789,
-        82513,
         133338,
+        82513,
         96582,
         77447
       ],
@@ -28546,7 +28642,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 8,
+      "armor": 10,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -28557,8 +28653,8 @@
         88945,
         102871,
         103798,
-        128107,
         111547,
+        128107,
         135954,
         76340,
         77448
@@ -28589,9 +28685,9 @@
       "childIds": [
         81570,
         103825,
-        128092,
         111296,
         117880,
+        128092,
         96615,
         98805,
         82604
@@ -28613,7 +28709,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 12,
+      "armor": 16,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": true,
@@ -28623,12 +28719,12 @@
         61915,
         77191,
         89700,
-        131188,
-        131189,
         80675,
-        82060,
         94526,
         94527,
+        131188,
+        131189,
+        82060,
         83638,
         61911
       ],
@@ -28713,7 +28809,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 18,
+      "armor": 20,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -28799,7 +28895,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 12,
+      "armor": 10,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -28811,9 +28907,9 @@
         104418,
         80809,
         135956,
-        76349,
         96581,
         97932,
+        76349,
         77475
       ],
       "companionId": 77475,
@@ -28870,9 +28966,9 @@
       "childIds": [
         62250,
         77188,
-        128095,
         117879,
         80568,
+        128095,
         95325,
         99061,
         77472
@@ -28905,8 +29001,8 @@
         88932,
         111549,
         92220,
-        131192,
         80783,
+        131192,
         82071,
         133728,
         77776
@@ -28937,10 +29033,10 @@
       "childIds": [
         73941,
         111293,
+        125872,
+        94538,
         131195,
         82070,
-        94538,
-        125872,
         133738,
         95319,
         98811,
@@ -29005,8 +29101,8 @@
       "childIds": [
         104983,
         112469,
-        130459,
         118402,
+        130459,
         113690,
         104985,
         104982
@@ -29038,10 +29134,10 @@
         77434,
         115394,
         106654,
-        128098,
         111060,
-        131190,
+        128098,
         94522,
+        131190,
         133732,
         97920,
         77872
@@ -29071,15 +29167,15 @@
       "pool": true,
       "childIds": [
         59860,
-        77182,
         89020,
+        77182,
         103816,
         106658,
-        131197,
         94532,
-        83641,
-        135948,
+        131197,
         95331,
+        135948,
+        83641,
         77477
       ],
       "companionId": 77477,
@@ -29140,11 +29236,11 @@
       "pool": true,
       "childIds": [
         61406,
-        127887,
         112474,
-        130458,
         120910,
+        127887,
         94533,
+        130458,
         135951,
         76341,
         98796,
@@ -29177,11 +29273,11 @@
         60218,
         103827,
         78751,
-        80574,
         123928,
+        80574,
+        125871,
         94524,
         82512,
-        125871,
         96576,
         99062,
         77784
@@ -29263,7 +29359,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 12,
+      "armor": 10,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -29321,7 +29417,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 15,
+      "armor": 18,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -29332,9 +29428,9 @@
         88943,
         115389,
         89705,
-        128091,
         111663,
         80078,
+        128091,
         131213,
         82509,
         77479
@@ -29399,8 +29495,8 @@
         114038,
         102876,
         103810,
-        128093,
         111297,
+        128093,
         135946,
         101973
       ],
@@ -29421,7 +29517,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 18,
+      "armor": 15,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -29532,7 +29628,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 13,
+      "armor": 17,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -29570,9 +29666,9 @@
         63605,
         89019,
         78752,
-        131187,
-        80778,
         120902,
+        80778,
+        131187,
         133729,
         83646,
         75172,
@@ -29603,8 +29699,8 @@
       "pool": true,
       "childIds": [
         60448,
-        77181,
         88933,
+        77181,
         111544,
         118392,
         80677,
@@ -29627,7 +29723,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 18,
+      "armor": 16,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -29637,8 +29733,8 @@
         57555,
         88941,
         106656,
-        128105,
         124122,
+        128105,
         96570,
         98799,
         77494
@@ -29668,14 +29764,14 @@
       "pool": true,
       "childIds": [
         75703,
-        128106,
         111065,
         120912,
+        128106,
         94525,
-        82391,
         94871,
         133739,
         95312,
+        82391,
         77788
       ],
       "companionId": 77788,
@@ -29704,8 +29800,8 @@
       "childIds": [
         104985,
         112468,
-        130460,
         118401,
+        130460,
         113692,
         104983,
         104981
@@ -29760,12 +29856,12 @@
       "pool": true,
       "childIds": [
         57562,
-        77179,
         88938,
-        131184,
+        77179,
         80573,
-        82514,
+        131184,
         95315,
+        82514,
         75170,
         77495
       ],
@@ -29786,7 +29882,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 16,
+      "armor": 18,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -29796,8 +29892,8 @@
         67554,
         112478,
         92185,
-        80784,
         120889,
+        80784,
         96613,
         97925,
         77502
@@ -29921,11 +30017,11 @@
       "pool": true,
       "childIds": [
         58537,
-        78748,
         117883,
-        82077,
+        78748,
         123927,
         124129,
+        82077,
         95326,
         97924,
         77507
@@ -29986,8 +30082,8 @@
         102868,
         115381,
         103813,
-        128096,
         118400,
+        128096,
         97929,
         82600
       ],
@@ -30021,9 +30117,9 @@
         105062,
         128101,
         80666,
-        83635,
-        134855,
         95311,
+        134855,
+        83635,
         96574,
         77792
       ],
@@ -30044,7 +30140,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 16,
+      "armor": 20,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -30080,8 +30176,8 @@
       "childIds": [
         61917,
         115397,
-        128102,
         80569,
+        128102,
         94528,
         75179,
         98813,
@@ -30104,7 +30200,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 14,
+      "armor": 18,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -30140,11 +30236,11 @@
       "childIds": [
         59815,
         102496,
-        92181,
         118389,
+        92181,
         131186,
-        76347,
         96427,
+        76347,
         77508
       ],
       "companionId": 77508,
@@ -30221,7 +30317,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 18,
+      "armor": 20,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -30229,9 +30325,9 @@
       "pool": true,
       "childIds": [
         60285,
-        128094,
         111294,
         92184,
+        128094,
         95322,
         75177,
         98801,
@@ -30320,8 +30416,8 @@
       "pool": true,
       "childIds": [
         59808,
-        78749,
         112483,
+        78749,
         118398,
         82508,
         98795
@@ -30382,9 +30478,9 @@
         61919,
         77189,
         106255,
-        131116,
-        80674,
         120893,
+        80674,
+        131116,
         82055,
         75151,
         77800
@@ -30414,10 +30510,10 @@
       "pool": true,
       "childIds": [
         60378,
-        83649,
         95324,
-        76342,
+        83649,
         96567,
+        76342,
         98807,
         77723
       ],
@@ -30481,8 +30577,8 @@
         131174,
         82094,
         95321,
-        99060,
         98806,
+        99060,
         77514,
         102748
       ],
@@ -30514,8 +30610,8 @@
         102491,
         77177,
         82081,
-        75161,
         96560,
+        75161,
         98788,
         77803
       ],
@@ -30548,8 +30644,8 @@
         128104,
         131175,
         83642,
-        96614,
         96573,
+        96614,
         97923,
         77805
       ],
@@ -30595,7 +30691,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 8,
+      "armor": 7,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -30633,12 +30729,12 @@
         105059,
         106655,
         118390,
-        131212,
         80782,
-        82504,
+        131212,
         94874,
         133734,
         95309,
+        82504,
         76351,
         77807
       ],
@@ -30670,8 +30766,8 @@
         115391,
         103807,
         107780,
-        131117,
         124125,
+        131117,
         98656
       ],
       "companionId": 98656,
@@ -30841,7 +30937,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 10,
+      "armor": 15,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -30883,8 +30979,8 @@
         80072,
         80567,
         82054,
-        82515,
         95329,
+        82515,
         103812,
         111662,
         96568,
@@ -31032,7 +31128,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 14,
+      "armor": 18,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -31044,8 +31140,8 @@
         92204,
         120914,
         82506,
-        76346,
         96578,
+        76346,
         77819
       ],
       "companionId": 77819,
@@ -31074,8 +31170,8 @@
       "childIds": [
         59863,
         115383,
-        80812,
         124132,
+        80812,
         83647,
         96571
       ],
@@ -31140,8 +31236,8 @@
         115386,
         111545,
         80077,
-        131194,
         94530,
+        131194,
         133724,
         134856,
         96583,
@@ -31166,7 +31262,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 12,
+      "armor": 10,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -31176,8 +31272,8 @@
         60216,
         77184,
         89703,
-        92192,
         118387,
+        92192,
         80570,
         76344,
         77825
@@ -31227,7 +31323,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 18,
+      "armor": 20,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -31272,8 +31368,8 @@
         102864,
         124123,
         94872,
-        134858,
         95313,
+        134858,
         77870
       ],
       "companionId": 77870,
@@ -31305,8 +31401,8 @@
         103818,
         120891,
         133725,
-        76348,
         96569,
+        76348,
         98790,
         77827
       ],
@@ -31370,8 +31466,8 @@
       "childIds": [
         57945,
         115392,
-        131196,
         120909,
+        131196,
         83650,
         76343,
         98800
@@ -31401,8 +31497,8 @@
       "pool": true,
       "childIds": [
         60450,
-        77180,
         88930,
+        77180,
         118388,
         80781,
         94535,
@@ -31437,8 +31533,8 @@
         102494,
         103820,
         105063,
-        111661,
         117884,
+        111661,
         101435
       ],
       "companionId": 101435,
@@ -31529,8 +31625,8 @@
         76520,
         88990,
         103817,
-        127888,
         120907,
+        127888,
         94873,
         133730,
         98798,
@@ -31553,7 +31649,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 10,
+      "armor": 8,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -31565,8 +31661,8 @@
         104419,
         105061,
         112475,
-        131176,
         120888,
+        131176,
         98660
       ],
       "companionId": 98660,
@@ -31614,7 +31710,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 10,
+      "armor": 15,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -31623,12 +31719,12 @@
       "childIds": [
         77911,
         107784,
-        92194,
         117881,
+        92194,
         124114,
         133737,
-        83633,
         95316,
+        83633,
         77878
       ],
       "companionId": 77878,
@@ -31722,9 +31818,9 @@
         114041,
         102914,
         112480,
+        123946,
         80571,
         80787,
-        123946,
         95314,
         75178,
         97928,
@@ -31759,8 +31855,8 @@
         102923,
         112471,
         118397,
-        76352,
         97922,
+        76352,
         77837
       ],
       "companionId": 77837,
@@ -31789,8 +31885,8 @@
       "childIds": [
         58022,
         111061,
-        80786,
         124115,
+        80786,
         94531,
         77839
       ],
@@ -31851,8 +31947,8 @@
       "pool": true,
       "childIds": [
         58040,
-        128103,
         118386,
+        128103,
         80673,
         82057,
         75138,
@@ -31915,9 +32011,9 @@
         114042,
         77187,
         106653,
-        128097,
         112479,
         120913,
+        128097,
         83648,
         97930,
         77843
@@ -31939,7 +32035,7 @@
       "attackGold": 0,
       "healthGold": 0,
       "manaCost": 0,
-      "armor": 18,
+      "armor": 15,
       "keywords": [],
       "isDuosOnly": false,
       "isSolosOnly": false,
@@ -32039,9 +32135,9 @@
         57559,
         111659,
         92183,
+        125867,
         80667,
         82058,
-        125867,
         97926
       ],
       "companionId": 77847,
@@ -32151,11 +32247,11 @@
       "pool": true,
       "childIds": [
         80539,
-        103819,
         89704,
-        127889,
+        103819,
         106627,
         117882,
+        127889,
         98812,
         77888
       ],
@@ -32222,8 +32318,8 @@
         112477,
         92182,
         80790,
-        82076,
         94537,
+        82076,
         95317,
         98810,
         77851
@@ -32254,8 +32350,8 @@
       "childIds": [
         66197,
         88944,
-        131211,
         120911,
+        131211,
         135957,
         96565,
         77857
@@ -32287,10 +32383,10 @@
         122958,
         103821,
         92180,
-        82505,
         133337,
-        76350,
-        96577
+        82505,
+        96577,
+        76350
       ],
       "companionId": 77853,
       "isToken": false,
@@ -32353,8 +32449,8 @@
         88942,
         107787,
         78753,
-        131183,
         80780,
+        131183,
         82053,
         82503,
         77859
@@ -32737,10 +32833,10 @@
       "pool": true,
       "childIds": [
         77478,
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "isToken": false,
       "isBuddy": false
@@ -35138,16 +35234,16 @@
       "childIds": [
         120363,
         120364,
-        120359,
         120367,
-        120365,
         120370,
-        120383,
+        120359,
         120373,
-        120386,
         120375,
+        120365,
         120378,
+        120383,
         120381,
+        120386,
         122333
       ],
       "isToken": false,
@@ -36007,10 +36103,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "greater",
       "isToken": false,
@@ -36417,10 +36513,10 @@
       "pool": true,
       "childIds": [
         113097,
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "greater",
       "isToken": false,
@@ -36448,10 +36544,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "lesser",
       "isToken": false,
@@ -36479,10 +36575,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "greater",
       "isToken": false,
@@ -38249,10 +38345,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "greater",
       "isToken": false,
@@ -38282,10 +38378,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "lesser",
       "isToken": false,
@@ -38531,10 +38627,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "lesser",
       "isToken": false,
@@ -38864,10 +38960,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "greater",
       "isToken": false,
@@ -38925,10 +39021,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "lesser",
       "isToken": false,
@@ -40241,10 +40337,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "lesser",
       "isToken": false,
@@ -40561,10 +40657,10 @@
       "isTimewarped": false,
       "pool": true,
       "childIds": [
-        130698,
-        130699,
+        70136,
         130700,
-        70136
+        130698,
+        130699
       ],
       "trinketTier": "lesser",
       "isToken": false,
